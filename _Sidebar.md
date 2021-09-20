@@ -1,1 +1,1 @@
-* [ lien vers la description textuelle](https://github.com/nightcoding-ai/projet-dintegration/wiki/Description-textuelle-du-projet)
+* [Description textuelle](https://github.com/nightcoding-ai/projet-dintegration/wiki/Description-textuelle-du-projet)
