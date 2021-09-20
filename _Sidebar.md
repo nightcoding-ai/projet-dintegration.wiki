@@ -1,1 +1,1 @@
-Ss
+* [ lien vers la description textuelle](https://github.com/nightcoding-ai/Azakana/wiki/Lien-de-l'application-&-vid%C3%A9o-de-pr%C3%A9sentation)
