@@ -15,12 +15,19 @@ Les utilisateurs cibles sont les écoliers allant de la première primaire jusqu
 # Fonctionnalités recherchées
 
 <details>
+
 -L'utilisateur doit avoir accès aux matières de son année scolaire.
+
 -L'utilisateur doit pouvoir choisir la matière dans laquelle il souhaite chercher les notes de cours.
+
 -L'utilisateur doit pouvoir partager ses notes soit sous forme de fichiers.
+
 -L'utilisateur doit pouvoir s'inscrire.
+
 -L'utilisateur doit pouvoir se connecter si il est inscrit.
+
 -L'utilisateur ne peut avoir accès qu'aux fonctionnalités citées précédemment uniquement si celui-ci est inscrit et connecté.
+
 </details>
 
 # Différentes technologies utilisées
@@ -66,8 +73,10 @@ Il doit respecter le RGPD.
 
 # Solutions existantes sur le marché
 <details>
-School Moov' pour les étudiants français. https://www.schoolmouv.fr/
-E-learning de la fédération Wallonie Bruxelles. https://elearning.cfwb.be/index.php?id=ead_avantages
+
+[School Moov'](https://www.schoolmouv.fr/) pour les étudiants français. 
+
+[E-learning](https://elearning.cfwb.be/index.php?id=ead_avantages) de la fédération Wallonie Bruxelles. 
 
 Notre différence principale est que les élèves peuvent partager leur notes sur le site/application.
 </details>
