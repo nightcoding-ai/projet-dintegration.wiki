@@ -8,7 +8,7 @@ En tant que valeur ajoutée, le projet permet de réunir les données de cours p
 # Client et utilisateurs cibles
 <details>
 
-Le client sera une école fictive qui pourrait rentrer dans le cadre du projet. Le client est donc representé par Junior Colson. 
+Le client sera un enseignant fictif qui pourrait rentrer dans le cadre du projet. Le client est donc representé par Junior Colson. 
 Les utilisateurs cibles sont les écoliers allant de la première primaire jusqu'à l'année de rhétorique.
 </details>
 
