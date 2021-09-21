@@ -63,7 +63,7 @@ Framework de style.
 
 # Contraites 
 <details>
-Le projet doit respecter une colorimétrie hexadécimal : #C1C1C1 #2C4251 #D16666.
+Le projet doit respecter une colorimétrie hexadécimale : #C1C1C1 #2C4251 #D16666.
 Il doit convenir à des jeunes allant de 6 ans à 18 ans. 
 Il doit respecter l'O.D.D. de l'éducation.
 Il doit respecter le RGPD.
