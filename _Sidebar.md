@@ -11,30 +11,43 @@
 
 
 ***
- **3. [[ Backlog ]]** 
+**3. [[ Backlog ]]** 
 
- **4. [[ Intégration ]]** 
+***
+**4. [[ Intégration ]]** 
 
-<u> **5. [[ Sprint ]]** </u>
+***
+**5. [[ Sprint ]]** 
 
-<u> **6. [[ Technologies ]]** </u>
+***
+**6. [[ Technologies ]]** 
 
-<u> **7. [[ Architecture / Schéma ]]** </u>
+***
+**7. [[ Architecture / Schéma ]]** 
 
-<u> **8. [[ Testing ]]** </u>
+***
+**8. [[ Testing ]]** 
 
-<u> **9. [[ Sécurité ]]** </u>
+***
+**9. [[ Sécurité ]]** 
 
-<u> **10. [[ DevOps ]]** </u>
+***
+**10. [[ DevOps ]]**
 
-<u> **11. [[ GDPR ]]** </u>
+***
+**11. [[ GDPR ]]** 
 
-<u> **12. [[ RSE ]]** </u>
+***
+**12. [[ RSE ]]** 
 
-<u> **13. [[ A mettre en avant ]]** </u>
+***
+**13. [[ A mettre en avant ]]** 
 
-<u> **14. [[ Manuel d'installation ]]** </u>
+***
+**14. [[ Manuel d'installation ]]** 
 
-<u> **15. [[ Ressources ]]** </u>
+***
+**15. [[ Ressources ]]** 
 
-<u> **16. [[ Notes personnelles ]]** </u>
+***
+**16. [[ Notes personnelles ]]** 
