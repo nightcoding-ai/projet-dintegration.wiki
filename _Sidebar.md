@@ -40,12 +40,12 @@
 ***
 **5. [[ Sprints ]]** 
 
-*
+
 
 ***
 **6. [[Technologies]]
 
-* [Choix et explication des technologies]
+* [Choix et explication des technologies]()
 
 ***
 **7. [[ Architecture / Schéma ]]** 
