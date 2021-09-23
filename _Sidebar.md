@@ -1,13 +1,15 @@
 * [Description textuelle](https://github.com/nightcoding-ai/projet-dintegration/wiki/Description-textuelle-du-projet)
 
- **1. [[Liens]]** 
 ***
+ **1. [[Liens]]** 
+
 
 * [Lien de l'application](https://github.com/nightcoding-ai/projet-dintegration/wiki/Liens#lien-de-lapplication)
 * [Lien de ...]()
 
-**2. [[ Client ]]** 
 ***
+**2. [[ Client ]]** 
+
 
 
 <u> **3. [[ Backlog ]]** </u>
