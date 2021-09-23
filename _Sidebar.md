@@ -1,53 +1,102 @@
-* [Description textuelle](https://github.com/nightcoding-ai/projet-dintegration/wiki/Description-textuelle-du-projet)
+
 
 ***
- **1. [[Liens]]** 
+ **0. [[Liens]]** 
 
 * [Lien de l'application](https://github.com/nightcoding-ai/projet-dintegration/wiki/Liens#lien-de-lapplication)
-* [Lien de ...]()
+* [Lien du gestionnaire de source]()
+* [Lien du gestionnaire de tâches]()
+* [Lien du gestionnaire de temps]()
+* [Lien vers la vidéo de présentation]()
+
+***
+**1. [[ Projet ]]** 
+
+* [Description textuelle](https://github.com/nightcoding-ai/projet-dintegration/wiki/Description-textuelle-du-projet)
+* [Maquettes ou schémas en support]()
+* [Liste des contraintes techniques éventuelles]()
 
 ***
 **2. [[ Client ]]** 
 
+* [Description du client]()
+* [Description des utilisateurs cibles]()
+* [Liste des réunions avec le client]()
+* [Notes prises durant les réunions pour connaitre les envies et avis du client]()
 
 ***
 **3. [[ Backlog ]]** 
 
+* [Liste et description des différents types d'utilisateurs]()
+* [Liste ordonnées de toutes les User stories]()
+* [Description suffisante des User Stories]()
+* [Liens Trello User Stories]()
+
 ***
 **4. [[ Intégration ]]** 
 
-***
-**5. [[ Sprint ]]** 
+* [Aspects intégration du projet]()
 
 ***
-**6. [[ Technologies ]]** 
+**5. [[ Sprints ]]** 
+
+*
+
+***
+**6. [[Technologies]]
+
+* [Choix et explication des technologies]
 
 ***
 **7. [[ Architecture / Schéma ]]** 
 
+* [Explication de la construction du projet]()
+* [Les bonnes pratiques (Linter, ...)]()
+* [Structure du Backend]()
+* [Structure et conception de la base de données]()
+* [Présentation de l'API]()
+* [Fonctionnement intéressant au sein du projet]()
+
+
 ***
 **8. [[ Testing ]]** 
+
+* [Tests unitaire]()
+* [Tests d'intégration]()
+* [Tests End 2 End]()
+
 
 ***
 **9. [[ Sécurité ]]** 
 
+* [Tout ce qui est en lien avec la sécurité]()
+
 ***
 **10. [[ DevOps ]]**
 
+* [Réalisation dans la cadre du cours de Monsieur Castiaux]()
 ***
 **11. [[ GDPR ]]** 
+
+* [Les réflexions et les mesures mises en place dans le contexte du GDPR]()
 
 ***
 **12. [[ RSE ]]** 
 
+* [Réflexions, analyses et actions dans le cadre du cours de Mmme Hecquet]()
+
 ***
 **13. [[ A mettre en avant ]]** 
 
+* [Les aspects de valeur]()
+
 ***
 **14. [[ Manuel d'installation ]]** 
+
+* [Installation du projet]()
 
 ***
 **15. [[ Ressources ]]** 
 
 ***
-**16. [[ Notes personnelles ]]** 
+**16. [[ Résumés personnelles ]]** 
