@@ -43,7 +43,7 @@
 
 
 ***
-**6. [[Technologies]]
+**6. [[Technologies]]**
 
 * [Choix et explication des technologies]()
 
