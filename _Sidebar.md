@@ -3,7 +3,6 @@
 ***
  **1. [[Liens]]** 
 
-
 * [Lien de l'application](https://github.com/nightcoding-ai/projet-dintegration/wiki/Liens#lien-de-lapplication)
 * [Lien de ...]()
 
@@ -11,10 +10,10 @@
 **2. [[ Client ]]** 
 
 
+***
+ **3. [[ Backlog ]]** 
 
-<u> **3. [[ Backlog ]]** </u>
-
-<u> **4. [[ Intégration ]]** </u>
+ **4. [[ Intégration ]]** 
 
 <u> **5. [[ Sprint ]]** </u>
 
