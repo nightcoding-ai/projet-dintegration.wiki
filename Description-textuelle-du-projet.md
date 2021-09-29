@@ -17,17 +17,17 @@ Les utilisateurs cibles sont tous les clients possibles qui sont investis dans l
 
 <details>
 
--L'utilisateur doit avoir accès aux choix des commerces participants dans une zone délimitée près de lui. 
+- L'utilisateur doit avoir accès aux choix des commerces participants dans une zone délimitée près de lui. 
 
--L'utilisateur doit pouvoir choisir les aliments ou denrées qu'il souhaite avoir dans son colis. 
+- L'utilisateur doit pouvoir choisir les aliments ou denrées qu'il souhaite avoir dans son colis. 
 
--L'utilisateur doit pouvoir voir ses commandes et son historique de commande. 
+- L'utilisateur doit pouvoir voir ses commandes et son historique de commande. 
 
--L'utilisateur doit pouvoir s'inscrire.
+- L'utilisateur doit pouvoir s'inscrire.
 
--L'utilisateur doit pouvoir se connecter s'il est inscrit.
+- L'utilisateur doit pouvoir se connecter s'il est inscrit.
 
--L'utilisateur ne peut avoir accès qu'aux fonctionnalités citées précédemment uniquement si celui-ci est inscrit et connecté.
+- L'utilisateur ne peut avoir accès qu'aux fonctionnalités citées précédemment uniquement si celui-ci est inscrit et connecté.
 
 - L'utilisateur en tant que client doit pouvoir scanné les produits qu'il souhaite mettre en vente sur l'application. 
 
