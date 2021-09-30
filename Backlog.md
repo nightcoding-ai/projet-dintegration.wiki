@@ -46,26 +46,39 @@ Cette US sera validée lorsque un mail sera envoyé automatiquement et de maniè
 
 </details>
 
-## US 10 : Enregistrement d'un nouveau produit
+## US 9 : Enregistrement d'un nouveau produit
 
 <details>
 ## US 9 - En tant que commerçant, je souhaites enregistrer les données relatives au produit dans la base de données
 
-## Description
+### Description
 Le commerçant a la possibilité d'enregistrer un nouveau produit pour son commerce en y ajoutant différentes données (nom du produit, date de péremption, image, prix). Cette US consiste à récupérer ces données entrées dans les différents champs du formulaire et de les envoyer dans la base de données. Cette opération à pour but de le publier la proposition du produit à tous les clients potentiels du produit afin qu'ils puissent en commander.
 
-## Critères d'acceptation
+### Critères d'acceptation
 - L'utilisateur doit être connecté à son compte commerçant.
 - Tous les champs présents doivent être remplis
 - S'il y a une erreur lié à un manque ou un certains problèmes, un message d'erreur doit s'afficher pour le signaler
 - Dès que les données sont enregistrées, l'utilisateur doit savoir que c'est fait et être redirigé vers sa liste de produits
 
-## Début et fin
+### Début et fin
 L'utilisateur entre sur l'interface d'ajout de produit et entre les données relative au produit souhaité. Lorsque cela fait, il appuie sur le bouton d'envoie afin d'ajouter les données dans la base de données. Enfin, dès que les données sont envoyées, un message signalant la réussite de l'ajout est affiché sur l'écran et l'utilisateur est redirigé vers la page contenant la liste des produits du commerce de l'utilisateur.
 
-## Tâches techniques
+## US 9.1 Ajout des données dans les champs
+En tant que commerçant, je souhaites pouvoir ajouter les informations écrites nécessaire à l'inscription du produit.
 
-## Maquettes
+Les champs écrits disponibles doivent correspondre au nom du produit, sa date de péremption et son prix.
+
+## US 9.2 En tant que commerçant, je souhaites pouvoir être dirigé vers la caméra du téléphone afin de prendre une photographie du produit
+Un bouton sur le programme mobile doit exister afin de rediriger l'utilisateur vers la caméra du téléphone de l'utilisateur afin de pouvoir prendre la photo voulue à mettre en valeur pour le produit.
+
+## US 9.3 En tant que commerçant, je souhaites récupérer l'image prise en photo dans la US 9.2 afin de remplir le champ nécessaire à l'envoie des données.
+Dès que la photographie prise est bonne, le programme doit rediriger l'utilisateur vers la page de création précédente avec les données déjà enregistrées précédemment. Durant la redirection, le programme doit récupérer l'image afin de l'enregistrer dans le modules stockant l'image.
+
+## US 9.4 En tant que commerçant, je souhaites pouvoir récupérer un fichier image afin de le compter comme l'image de présentation du produit
+L'objectif de cette US est d'avoir un bouton permettant la recherche d'une image dans les fichiers de l'appareil (ordinateur ou téléphone) afin de retrouver l'image voulue pour présenter le produit.
+
+## US 9.5 En tant que commerçant, je souhaites pouvoir envoyer les données des champs du formulaire afin de les enregistrer dans la base de données
+Un bouton sur lequel appuyer est présent sur la page d'ajout d'un produit afin de sélectionner les données des champs et les envoyer au format adéquat de la base de données afin qu'elle les reçoivent correctement.
 
 </details>
 
