@@ -82,7 +82,5 @@ La partie historique se présentera sous forme de liste avec comme en-tête le n
 - Le total
 </details>
 
-<details>
-</details>
 
 # Lien Trello des User Stories
