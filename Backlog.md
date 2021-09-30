@@ -26,7 +26,7 @@ C'est pour cela que nous pouvons diviser cette US en plusieurs US qui permettra 
 ## US 7.1 : Le paiement 
 
 En tant qu'utilisateur, je souhaite avoir la possibilité de payer en ligne via les services de paiement en ligne actuels et courants. 
-
+  
 Dans ces services, il y a la possibilité de payer avec Bancontact / Mastercard qui sera sous forme de formulaire à envoyer, dans ce formulaire se trouvera les données de la carte bancaire, le nom de l'acheteur et le code CVV optionnel. 
 
 Il y a également le souhait de pouvoir payer avec les moyens de paiement modernes qui sont Google Pay ou Apple pay, et Paypal. Cela sous fera sous forme du service même avec adresse mail et mot de passe du compte soit Google, soit Apple, soit Paypal. L'utilisateur souhaite également pouvoir sauvegarder ces données de paiement afin de ne pas les réintroduire. 
