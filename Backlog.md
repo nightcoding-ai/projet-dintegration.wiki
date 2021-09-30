@@ -100,7 +100,10 @@ En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les co
 ### Description
 La partie historique se présentera sous forme de liste avec comme en-tête de chaque commande le numéro des commande. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Il pourra dérouler la liste afin de voir la suite des commandes antérieurs.
 
-### Maquettes
+### Critères d'acceptation
+- Les informations doivent être conformes à la commande
+- La colorimétrie décrite doit être respecté 
+- L'historique doit s'afficher de façon clair et précise
 
 ## US 11.1 : Détail dans l'historique
 En tant qu'utilisateur, je souhaite avoir accès au détail de toutes mes commandes.
