@@ -33,12 +33,15 @@ Il y a également le souhait de pouvoir payer avec les moyens de paiement modern
 
 Et enfin, l'utilisateur souhaite avoir la possibilité de choisir le paiement sur place dans les options de paiement afin de ne pas devoir introduire ces données bancaires en cas de doutes ou de craintes des paiements en ligne. 
 
+Cette US sera validée lorsque le service de paiement fonctionnera sans bug ou problème pour l'utilisateur et le marchand qui recevra sa part. 
+
 ## US 7.2 : Le service de mail
 
 En tant qu'utilisateur, je souhaite recevoir un mail récapitulant le montant de ma commande et le contenu de ma commande à la suite de mon paiement en ligne. 
 
 Nous devons donc, en terme de tâches techniques, implémenter un service de mail automatique qui enverra un mail à chaque confirmation de paiement d'un client. Créer le template, le corps du mail qui sera complété automatiquement avec les informations de la commande du client ainsi que les données du client afin de lui soumettre une facture de qualité et de qui respecte le côté légal du marchand. 
 
+Cette US sera validée lorsque un mail sera envoyé automatiquement et de manière complété après le paiement de la commande par le client. 
 
 
 </details>
