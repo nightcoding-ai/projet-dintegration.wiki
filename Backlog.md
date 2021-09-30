@@ -53,6 +53,7 @@ Cette US sera validée lorsque un mail sera envoyé automatiquement et de maniè
 
 
 </details>
+
 ## US 8 : Lecture de la carte client et ajout des points
 <details>
 
