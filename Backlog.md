@@ -98,6 +98,7 @@ La partie historique se présentera sous forme de liste avec comme en-tête le n
 - Le total
 
 ### Tâches techniques
+Concernant la tâche technique, la difficulté sera de récupérer les différentes informations dans les différents services de l'application/site.
 ### Maquettes
 </details>
 
