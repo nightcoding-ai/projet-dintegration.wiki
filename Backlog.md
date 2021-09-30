@@ -2,6 +2,7 @@
 
 # Liste ordonnées de toutes les User Stories
 ## US n°7 : En tant qu'utilisateur, je souhaite avec un service de paiement en ligne afin de payer ma commande
+## US n°8 : En tant qu'utilisateur je souhaite pouvoir scanner ma carte client et pour obtenir des points
 <details>
 
 [Description de l'US](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog#us-n7-)
@@ -51,6 +52,19 @@ Nous devons donc, en terme de tâches techniques, implémenter un service de mai
 Cette US sera validée lorsque un mail sera envoyé automatiquement et de manière complété après le paiement de la commande par le client. 
 
 
+</details>
+## US 8 : Lecture de la carte client et ajout des points
+<details>
+
+## US 8 : En tant qu'utilisateur je souhaite pouvoir scanner ma carte client et pour obtenir des points
+### Description
+L'utilisateur qui a finalisé ses achats via bangoo, a la possibilité via une carte client bangoo, de la faire scanner pour obtenir sur son compte bangoo des points, avec ceux-ci pourra obtenir des récompenses dans la boutique.
+
+Scénario 1 : Le paiement est accepté
+Etant donnée le paiement est accepté
+Et que la carte est valide
+Et que le magasin peut scanner la carte
+Alors la personne en caisse scanne la carte. Via le code barre de la carte, le compte correspondant reçoit sur son compte directement des points par tranche d'un certain montant.
 </details>
 
 ## US 9 : Ajout d'un nouveau produit
