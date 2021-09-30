@@ -52,7 +52,7 @@ Cette US sera validée lorsque un mail sera envoyé automatiquement et de maniè
 
 ## US 9 : En tant que commerçant, je souhaites enregistrer les données relatives au produit dans la base de données
 ### Description
-Le commerçant a la possibilité d'enregistrer un nouveau produit pour son commerce en y ajoutant différentes données (nom du produit, date de péremption, image, prix). Cette US consiste à récupérer ces données entrées dans les différents champs du formulaire et de les envoyer dans la base de données. Cette opération à pour but de le publier la proposition du produit à tous les clients potentiels du produit afin qu'ils puissent en commander.
+Le commerçant a la possibilité d'enregistrer un nouveau produit pour son commerce en y ajoutant différentes données (nom du produit, date de péremption, image, prix). Cette US consiste à récupérer ces données entrées dans les différents champs du formulaire et de les envoyer dans la base de données. Cette opération à pour but de le publier la proposition du produit à tous les clients potentiels du produit afin qu'ils puissent en commander. J'estime que cette US a un poids de 15 heures au total en comprenant toutes les sous-tâches.
 
 ### Critères d'acceptation
 - L'utilisateur doit être connecté à son compte commerçant.
@@ -62,6 +62,7 @@ Le commerçant a la possibilité d'enregistrer un nouveau produit pour son comme
 
 ### Début et fin
 L'utilisateur entre sur l'interface d'ajout de produit et entre les données relative au produit souhaité. Lorsque cela fait, il appuie sur le bouton d'envoie afin d'ajouter les données dans la base de données. Enfin, dès que les données sont envoyées, un message signalant la réussite de l'ajout est affiché sur l'écran et l'utilisateur est redirigé vers la page contenant la liste des produits du commerce de l'utilisateur.
+
 
 ## US 9.1 Ajout des données dans les champs
 En tant que commerçant, je souhaites pouvoir ajouter les informations écrites nécessaire à l'inscription du produit.
