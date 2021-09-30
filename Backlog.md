@@ -113,7 +113,7 @@ En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les co
 ### Durée : 30h
 
 ### Description
-La partie historique se présentera sous forme de liste avec comme en-tête de chaque commande le numéro des commande. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Il pourra dérouler la liste afin de voir la suite des commandes antérieurs.
+L'utilisateur doit être inscrit et connecté afin d'utiliser cette fonctionnalité, nous sommes dans ce cas pour cette US. La partie historique se présentera sous forme de liste avec comme en-tête de chaque commande le numéro des commande. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Il pourra dérouler la liste afin de voir la suite des commandes antérieurs. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
 
 ### Critères d'acceptation
 - Les informations doivent être conformes à la commande
@@ -129,6 +129,11 @@ Une fois que vous arrivez dans l'onglet historique de commande, vous avez la pos
 - La date de la commande
 - Le mode de paiement
 - Le total
+
+## US 11.2 : Pas d'historique
+En tant qu'utilisateur, j'aimerai avoir accès à l'historique malgré que je n'ai pas encore fais de commande.
+
+Dans ce là il ne figure pas de liste des commandes, il y a un un affichage où il est écrit 'Aucunes commandes passées'. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
 </details>
 
 
