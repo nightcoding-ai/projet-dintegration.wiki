@@ -12,7 +12,7 @@
 ***
 **1. [[ Projet ]]** 
 
-* [Description textuelle](https://github.com/nightcoding-ai/projet-dintegration/wiki/Description-textuelle-du-projet)
+* [Description textuelle](https://github.com/nightcoding-ai/projet-dintegration/wiki/Projet#description-textuelle-du-projet)
 * [Maquettes ou schémas en support]()
 * [Liste des contraintes techniques éventuelles]()
 
