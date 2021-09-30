@@ -104,6 +104,11 @@ Le commerçant a la possibilité d'enregistrer un nouveau produit pour son comme
 ### Début et fin
 L'utilisateur entre sur l'interface d'ajout de produit et entre les données relative au produit souhaité. Lorsque cela fait, il appuie sur le bouton d'envoie afin d'ajouter les données dans la base de données. Enfin, dès que les données sont envoyées, un message signalant la réussite de l'ajout est affiché sur l'écran et l'utilisateur est redirigé vers la page contenant la liste des produits du commerce de l'utilisateur.
 
+### Maquettes
+Version web
+![Web](https://cdn.discordapp.com/attachments/888019915175497809/893058754403242004/Schema_PC.png)
+Version mobile
+![Mobile](https://cdn.discordapp.com/attachments/888019915175497809/893058748426379265/Schema_GSM.png)
 
 ## US 9.1 Ajout des données dans les champs
 En tant que commerçant, je souhaites pouvoir ajouter les informations écrites nécessaire à l'inscription du produit.
