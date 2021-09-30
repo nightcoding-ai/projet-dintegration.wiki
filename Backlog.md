@@ -46,10 +46,11 @@ Cette US sera validée lorsque un mail sera envoyé automatiquement et de maniè
 
 </details>
 
-## US 9 : En tant que commerçant, je souhaites enregistrer les données relatives au produit dans la base de données
+## US 9 : Ajout d'un nouveau produit
 
 <details>
 
+## US 9 : En tant que commerçant, je souhaites enregistrer les données relatives au produit dans la base de données
 ### Description
 Le commerçant a la possibilité d'enregistrer un nouveau produit pour son commerce en y ajoutant différentes données (nom du produit, date de péremption, image, prix). Cette US consiste à récupérer ces données entrées dans les différents champs du formulaire et de les envoyer dans la base de données. Cette opération à pour but de le publier la proposition du produit à tous les clients potentiels du produit afin qu'ils puissent en commander.
 
