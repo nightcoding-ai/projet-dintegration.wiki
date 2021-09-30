@@ -1,7 +1,7 @@
 # Liste et description des différents types d'utilisateurs
 
 # Liste ordonnées de toutes les User Stories
-## US n°7 : Paiement en ligne
+## US n°7 : En tant qu'utilisateur, je souhaite avec un service de paiement en ligne afin de payer ma commande
 <details>
 
 [Description de l'US](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog#us-n7-)
