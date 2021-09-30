@@ -43,6 +43,8 @@ Les cas d'erreurs qui feront parti des tests sont :
 
 Cette US sera validée lorsque le service de paiement fonctionnera sans bug ou problème pour l'utilisateur et le marchand qui recevra sa part. 
 
+### Maquette provisoire 
+![Maquette paiement](https://github.com/nightcoding-ai/projet-dintegration/blob/745259107fcac75ec5c547d3910079cb3cc4cfe6/Maquette%20Wiki/Screenshot%202021-09-30%20at%2010.45.13%20AM.png)
 ## US 7.2 : Le service de mail
 
 En tant qu'utilisateur, je souhaite recevoir un mail récapitulant le montant de ma commande et le contenu de ma commande à la suite de mon paiement en ligne. 
