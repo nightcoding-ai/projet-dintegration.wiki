@@ -131,7 +131,7 @@ Un bouton sur lequel appuyer est présent sur la page d'ajout d'un produit afin 
 
 </details>
 
-## US 11 : Historique des commandes
+## US 11 : Historique de commande
 
 <details>
 En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les commandes que j'ai passé auparavant.  
