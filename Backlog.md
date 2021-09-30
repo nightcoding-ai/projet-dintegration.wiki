@@ -43,4 +43,6 @@ Nous devons donc, en terme de tâches techniques, implémenter un service de mai
 
 </details>
 
+## US 11 : Historique des commandes
+
 # Lien Trello des User Stories
