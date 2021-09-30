@@ -100,6 +100,16 @@ La partie historique se présentera sous forme de liste avec comme en-tête le n
 ### Tâches techniques
 Concernant la tâche technique, la difficulté sera de récupérer les différentes informations dans les différents services de l'application/site et de les réunir dans un onglet.
 ### Maquettes
+
+## US 11.1 : Détail dans l'historique
+En tant qu'utilisateur, je souhaite avoir accès au détail de toutes mes commandes.
+
+Une fois que vous arrivez dans l'onglet historique de commande, vous avez la possibilité d'accéder aux détails de chaque commande. Les informations qui y figureront sont :
+- Le numéro de commande
+- Les produits achetés
+- La date de la commande
+- Le mode de paiement
+- Le total
 </details>
 
 
