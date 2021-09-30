@@ -91,12 +91,7 @@ En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les co
 ### Durée : 30h
 
 ### Description
-La partie historique se présentera sous forme de liste avec comme en-tête le numéro de commande. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Concernant le détail de commande il y figurera :
-- Le numéro de commande
-- Les produits achetés
-- La date de la commande
-- Le mode de paiement
-- Le total
+La partie historique se présentera sous forme de liste avec comme en-tête les numéro des commandes. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Il pourra dérouler la liste afin de voir la suite des commandes antérieurs.
 
 ### Tâches techniques
 Concernant la tâche technique, la difficulté sera de récupérer les différentes informations dans les différents services de l'application/site et de les réunir dans un onglet.
