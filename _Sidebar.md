@@ -4,25 +4,25 @@
  **0. [[Liens]]** 
 
 * [Lien de l'application](https://github.com/nightcoding-ai/projet-dintegration/wiki/Liens#lien-de-lapplication)
-* [Lien du gestionnaire de source]()
-* [Lien du gestionnaire de tâches]()
-* [Lien du gestionnaire de temps]()
-* [Lien vers la vidéo de présentation]()
+* [Lien du gestionnaire de source](https://github.com/nightcoding-ai/projet-dintegration/wiki/Liens#lien-du-gestionnaire-de-source)
+* [Lien du gestionnaire de tâches](https://github.com/nightcoding-ai/projet-dintegration/wiki/Liens#lien-du-gestionnaire-de-t%C3%A2ches)
+* [Lien du gestionnaire de temps](https://github.com/nightcoding-ai/projet-dintegration/wiki/Liens#lien-du-gestionnaire-de-temps)
+* [Lien vers la vidéo de présentation](https://github.com/nightcoding-ai/projet-dintegration/wiki/Liens#lien-vers-la-vid%C3%A9o-de-pr%C3%A9sentation)
 
 ***
 **1. [[ Projet ]]** 
 
 * [Description textuelle](https://github.com/nightcoding-ai/projet-dintegration/wiki/Projet#description-textuelle-du-projet)
-* [Maquettes ou schémas en support]()
-* [Liste des contraintes techniques éventuelles]()
+* [Maquettes ou schémas en support](https://github.com/nightcoding-ai/projet-dintegration/wiki/Projet#maquettes-ou-sch%C3%A9mas-en-support)
+* [Liste des contraintes techniques éventuelles](https://github.com/nightcoding-ai/projet-dintegration/wiki/Projet#listes-des-contraintes-techniques-%C3%A9ventuelles)
 
 ***
 **2. [[ Client ]]** 
 
-* [Description du client]()
-* [Description des utilisateurs cibles]()
-* [Liste des réunions avec le client]()
-* [Notes prises durant les réunions pour connaitre les envies et avis du client]()
+* [Description du client](https://github.com/nightcoding-ai/projet-dintegration/wiki/Client#description-du-client)
+* [Description des utilisateurs cibles](https://github.com/nightcoding-ai/projet-dintegration/wiki/Client#description-des-utilisateurs-cibles)
+* [Liste des réunions avec le client](https://github.com/nightcoding-ai/projet-dintegration/wiki/Client#listes-des-r%C3%A9unions-avec-le-client)
+* [Notes prises durant les réunions pour connaitre les envies et avis du client](https://github.com/nightcoding-ai/projet-dintegration/wiki/Client#notes-prises-durant-les-r%C3%A9unions)
 
 ***
 **3. [[ Backlog ]]** 
@@ -35,7 +35,7 @@
 ***
 **4. [[ Intégration ]]** 
 
-* [Aspects intégration du projet]()
+* [Aspects intégration du projet](https://github.com/nightcoding-ai/projet-dintegration/wiki/Int%C3%A9gration#aspects-int%C3%A9gration-du-projets)
 
 ***
 **5. [[ Sprints ]]** 
@@ -45,25 +45,25 @@
 ***
 **6. [[Technologies]]**
 
-* [Choix et explication des technologies]()
+* [Choix et explication des technologies](https://github.com/nightcoding-ai/projet-dintegration/wiki/Technologies#choix-et-explications-des-technologies)
 
 ***
 **7. [[ Architecture / Schéma ]]** 
 
-* [Explication de la construction du projet]()
-* [Les bonnes pratiques (Linter, ...)]()
-* [Structure du Backend]()
-* [Structure et conception de la base de données]()
-* [Présentation de l'API]()
-* [Fonctionnement intéressant au sein du projet]()
+* [Explication de la construction du projet](https://github.com/nightcoding-ai/projet-dintegration/wiki/Architecture---Sch%C3%A9ma#explication-de-la-construction-du-projet)
+* [Les bonnes pratiques (Linter, ...)](https://github.com/nightcoding-ai/projet-dintegration/wiki/Architecture---Sch%C3%A9ma#les-bonnes-pratiques)
+* [Structure du Backend](https://github.com/nightcoding-ai/projet-dintegration/wiki/Architecture---Sch%C3%A9ma#structure-du-backend)
+* [Structure et conception de la base de données](https://github.com/nightcoding-ai/projet-dintegration/wiki/Architecture---Sch%C3%A9ma#structure-et-conception-de-la-base-de-donn%C3%A9es)
+* [Présentation de l'API](https://github.com/nightcoding-ai/projet-dintegration/wiki/Architecture---Sch%C3%A9ma#pr%C3%A9sentation-de-lapi)
+* [Fonctionnement intéressant au sein du projet](https://github.com/nightcoding-ai/projet-dintegration/wiki/Architecture---Sch%C3%A9ma#fonctionnement-int%C3%A9ressant-au-sein-du-projet)
 
 
 ***
 **8. [[ Testing ]]** 
 
-* [Tests unitaire]()
-* [Tests d'intégration]()
-* [Tests End 2 End]()
+* [Tests unitaire](https://github.com/nightcoding-ai/projet-dintegration/wiki/Testing#tests-unitaires)
+* [Tests d'intégration](https://github.com/nightcoding-ai/projet-dintegration/wiki/Testing#tests-dint%C3%A9gration)
+* [Tests End 2 End](https://github.com/nightcoding-ai/projet-dintegration/wiki/Testing#tests-end-2-end)
 
 
 ***
