@@ -33,6 +33,13 @@ Il y a également le souhait de pouvoir payer avec les moyens de paiement modern
 
 Et enfin, l'utilisateur souhaite avoir la possibilité de choisir le paiement sur place dans les options de paiement afin de ne pas devoir introduire ces données bancaires en cas de doutes ou de craintes des paiements en ligne. 
 
+Les cas d'erreurs qui feront parti des tests sont : 
+ 
+- Le paiement en ligne échoue mais le mail de confirmation s'envoie tout de même 
+- Le paiement en ligne échoue tout court 
+- Le paiement en ligne réussi mais le mail de confirmation ne s'envoie pas 
+- Le paiement en ligne réussi, le mail s'envoie mais celui-ci est erroné ou incomplet
+
 Cette US sera validée lorsque le service de paiement fonctionnera sans bug ou problème pour l'utilisateur et le marchand qui recevra sa part. 
 
 ## US 7.2 : Le service de mail
