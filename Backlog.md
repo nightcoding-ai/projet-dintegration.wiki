@@ -10,6 +10,23 @@
 </details>
 
 # Description suffisante des User Stories
+## US n°6 :
+<details>
+En tant qu'utilisateur connecté, je souhaite avoir un panier pour y mettre mes achats et sélectionner les produits que je souhaite payer.  
+
+### Critères d'acceptation : 
+- L'ajout d'un article sera suivi d'une notification
+- L'icone de panier indiquera le nombre d'articles en suspens
+- Le panier affiche les articles avec leur photo, nom et prix
+- Le panier permet de cocher les articles que l'on désire payer/retirer
+- Le panier indique le temps restant avant péremption/date de fin de chaque produit
+- Message lors de l'ajout d'un article avec choix de payer maintenant ou de poursuivre les achats
+
+### Durée : 25h
+### User Story 6.1
+En tant qu'utilisateur, je souhaite avoir un icone de panier avec le nombre d'articles ajoutés.
+
+</details>
 
 ## US n°7 : Paiement en ligne
 <details>
