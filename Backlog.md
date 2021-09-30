@@ -70,6 +70,8 @@ Nous devons donc, en terme de tâches techniques, implémenter un service de mai
 
 Cette US sera validée lorsque un mail sera envoyé automatiquement et de manière complété après le paiement de la commande par le client. 
 
+### Temps de réalisation
+La durée estimée est de 15h ne connaissant pas l'implémentation du service mail
 
 </details>
 
