@@ -3,7 +3,9 @@
 # Liste ordonnées de toutes les User Stories
 ## US n°7 : Paiement en ligne
 <details>
+
 [Description de l'US](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog/_edit#us-n7-)
+
 </details>
 
 # Description suffisante des User Stories
