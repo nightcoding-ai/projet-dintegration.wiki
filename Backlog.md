@@ -1,7 +1,44 @@
-## Liste et description des différents types d'utilisateurs
+# Liste et description des différents types d'utilisateurs
 
-## Liste ordonnées de toutes les User Stories
+# Liste ordonnées de toutes les User Stories
+## US n°7 : Paiement en ligne
+<details>
+[Description de l'US](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog/_edit#us-n7-)
+</details>
 
-## Description suffisante des User Stories
+# Description suffisante des User Stories
 
-## Lien Trello des User Stories
+## US n°7 : 
+<details>
+En tant qu'utilisateur, je souhaite avoir la possibilité de payer en ligne mon panier via les moyens connus de paiement comme Bancontact, Paypal, Google pay. 
+
+Cette User Story sera considérée comme terminée et validée lorsque l'utilisateur pourra payer en ligne sans problème et lorsqu'il reçoit un email après la validation du paiement de sa commande. 
+
+Au niveau des tâches technique il y a : 
+
+- L'implémentation du service de paiement. 
+- L'implémentation du service de mail
+
+C'est pour cela que nous pouvons diviser cette US en plusieurs US qui permettra d'alleger le travail de cette grosse US : 
+
+## US 7.1 : Le paiement 
+
+En tant qu'utilisateur, je souhaite avoir la possibilité de payer en ligne via les services de paiement en ligne actuels et courants. 
+
+Dans ces services, il y a la possibilité de payer avec Bancontact / Mastercard qui sera sous forme de formulaire à envoyer, dans ce formulaire se trouvera les données de la carte bancaire, le nom de l'acheteur et le code CVV optionnel. 
+
+Il y a également le souhait de pouvoir payer avec les moyens de paiement modernes qui sont Google Pay ou Apple pay, et Paypal. Cela sous fera sous forme du service même avec adresse mail et mot de passe du compte soit Google, soit Apple, soit Paypal. L'utilisateur souhaite également pouvoir sauvegarder ces données de paiement afin de ne pas les réintroduire. 
+
+Et enfin, l'utilisateur souhaite avoir la possibilité de choisir le paiement sur place dans les options de paiement afin de ne pas devoir introduire ces données bancaires en cas de doutes ou de craintes des paiements en ligne. 
+
+## US 7.2 : Le service de mail
+
+En tant qu'utilisateur, je souhaite recevoir un mail récapitulant le montant de ma commande et le contenu de ma commande à la suite de mon paiement en ligne. 
+
+Nous devons donc, en terme de tâches techniques, implémenter un service de mail automatique qui enverra un mail à chaque confirmation de paiement d'un client. Créer le template, le corps du mail qui sera complété automatiquement avec les informations de la commande du client ainsi que les données du client afin de lui soumettre une facture de qualité et de qui respecte le côté légal du marchand. 
+
+
+
+</details>
+
+# Lien Trello des User Stories
