@@ -4,7 +4,7 @@
 ## US n°7 : Paiement en ligne
 <details>
 
-[Description de l'US](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog/_edit#us-n7-)
+[Description de l'US](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog#us-n7-)
 
 </details>
 
