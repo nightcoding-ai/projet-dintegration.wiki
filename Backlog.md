@@ -72,6 +72,17 @@ L'utilisateur entre sur l'interface d'ajout de produit et entre les données rel
 ## US 11 : Historique des commandes
 
 <details>
+En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les commandes que j'ai passé auparavant.
+
+La partie historique se présentera sous forme de liste avec comme en-tête le numéro de commande. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Concernant le détail de commande il y figurera :
+- Le numéro de commande
+- Les produits achetés
+- La date de la commande
+- Le mode de paiement
+- Le total
+</details>
+
+<details>
 </details>
 
 # Lien Trello des User Stories
