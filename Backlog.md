@@ -51,12 +51,6 @@ Il y a également le souhait de pouvoir payer avec les moyens de paiement modern
 
 Et enfin, l'utilisateur souhaite avoir la possibilité de choisir le paiement sur place dans les options de paiement afin de ne pas devoir introduire ces données bancaires en cas de doutes ou de craintes des paiements en ligne. 
 
-Les cas d'erreurs qui feront parti des tests sont : 
- 
-- Le paiement en ligne échoue mais le mail de confirmation s'envoie tout de même 
-- Le paiement en ligne échoue tout court 
-- Le paiement en ligne réussi mais le mail de confirmation ne s'envoie pas 
-- Le paiement en ligne réussi, le mail s'envoie mais celui-ci est erroné ou incomplet
 
 Cette US sera validée lorsque le service de paiement fonctionnera sans bug ou problème pour l'utilisateur et le marchand qui recevra sa part. 
 
@@ -69,6 +63,24 @@ En tant qu'utilisateur, je souhaite recevoir un mail récapitulant le montant de
 Nous devons donc, en terme de tâches techniques, implémenter un service de mail automatique qui enverra un mail à chaque confirmation de paiement d'un client. Créer le template, le corps du mail qui sera complété automatiquement avec les informations de la commande du client ainsi que les données du client afin de lui soumettre une facture de qualité et de qui respecte le côté légal du marchand. 
 
 Cette US sera validée lorsque un mail sera envoyé automatiquement et de manière complété après le paiement de la commande par le client. 
+
+## Tâches techniques :
+
+- Formulaire de carte Bancontact qui sera transmis vers les banques pour effectuer la transaction. 
+- Connexion vers le compte Apple ou Google Pay ou Paypal qui fera le paiement de la commande
+- Création du service de mail 
+- Création du template de mail
+- Complétion automatique du mail
+- Envoie du mail après paiement 
+- Envoie du mail de recap de commande
+- Page de paiement 
+
+### Les cas d'erreurs qui feront parti des tests sont : 
+ 
+- Le paiement en ligne échoue mais le mail de confirmation s'envoie tout de même 
+- Le paiement en ligne échoue tout court 
+- Le paiement en ligne réussi mais le mail de confirmation ne s'envoie pas 
+- Le paiement en ligne réussi, le mail s'envoie mais celui-ci est erroné ou incomplet
 
 ### Temps de réalisation
 La durée estimée est de 15h ne connaissant pas l'implémentation du service mail
