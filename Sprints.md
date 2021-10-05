@@ -1,7 +1,11 @@
-### Sprint Planning Meeting (Christopher Fauconnier):  
+### Sprint Planning Meeting :
+> Responsable : Christopher Fauconnier
 
-### Daily Scrum Meeting (Simon Périquet)
+### Daily Scrum Meeting 
+> Responsable : Simon Périquet
 
-### Sprint Review (Nicolas Martou)
+### Sprint Review 
+> Responsable : Nicolas Martou
 
-### Sprint Retrospective (Geoffrey Brogniet)
+### Sprint Retrospective 
+> Responsable : Geoffrey Brogniet
