@@ -2,10 +2,20 @@
 
 # Liste ordonnées de toutes les User Stories
 ## US 1 : Inscription
+<details>
+</details>
 ## US 2 : Connexion
+<details>
+</details>
 ## US 3 : Déconnexion
+<details>
+</details>
 ## US 4 : Choix du magasin participant
+<details>
+</details>
 ## US 5 : Liste des produits
+<details>
+</details>
 
 ## US 6 : Le panier 
 <details>
@@ -205,7 +215,13 @@ Dans ce là il ne figure pas de liste des commandes, il y a un un affichage où 
 </details>
 
 ## US 11 : Lecteur de codes barres
+<details>
+</details>
 ## US 12 : Boutique des points clients
+<details>
+</details>
 # Lien Trello des User Stories
-
+<details>
 [Lien](https://trello.com/c/h1geF76H/70-us-07-paiement-en-ligne)
+</details>
+
