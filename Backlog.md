@@ -62,7 +62,7 @@ Lorsque l'article sera ajouté avec succès, une petite banderole verte apparait
 
 </details>
 
-## US n°7 : Paiement en ligne
+## US 7 : Paiement en ligne
 <details>
 En tant qu'utilisateur, je souhaite avoir la possibilité de payer en ligne mon panier via les moyens connus de paiement comme Bancontact, Paypal, Google pay. 
 
