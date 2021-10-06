@@ -227,7 +227,7 @@ Dans ce là il ne figure pas de liste des commandes, il y a un un affichage où 
 </details>
 
 # Lien Trello des User Stories
-<details>
+
 [Lien](https://trello.com/c/h1geF76H/70-us-07-paiement-en-ligne)
-</details>
+
 
