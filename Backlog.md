@@ -10,7 +10,7 @@
 </details>
 
 # Description suffisante des User Stories
-## US n°6 :
+## US n°6 : le panier 
 <details>
 En tant qu'utilisateur connecté, je souhaite avoir un panier pour y mettre mes achats et sélectionner les produits que je souhaite payer.  
 
@@ -20,11 +20,13 @@ En tant qu'utilisateur connecté, je souhaite avoir un panier pour y mettre mes 
 - Le panier affiche les articles avec leur photo, nom et prix
 - Le panier permet de cocher les articles que l'on désire payer/retirer
 - Le panier indique le temps restant avant péremption/date de fin de chaque produit
-- Message lors de l'ajout d'un article avec choix de payer maintenant ou de poursuivre les achats
 
-### Durée : 25h
-### User Story 6.1
-En tant qu'utilisateur, je souhaite avoir un icone de panier avec le nombre d'articles ajoutés.
+Afin de réaliser correctement cette User Story, elle sera divisée en plusieurs parties triées par ordre d'importance. Les US suivantes sont écrites en supposant que l'ajout d'articles au panier est fonctionnel.
+
+## User Story 6.1 : nombre d'articles dans le panier
+En tant qu'utilisateur, je souhaite avoir un icone de panier avec le nombre d'articles ajoutés afin de surveiller mes achats.
+
+
 
 </details>
 
