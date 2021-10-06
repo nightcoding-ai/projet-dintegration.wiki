@@ -29,7 +29,6 @@
 
 * [Liste et description des différents types d'utilisateurs](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog#liste-et-description-des-diff%C3%A9rents-types-dutilisateurs)
 * [Liste ordonnées de toutes les User stories](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog#liste-ordonn%C3%A9es-de-toutes-les-user-stories)
-* [Description suffisante des User Stories](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog#description-suffisante-des-user-stories)
 * [Liens Trello User Stories](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog#lien-trello-des-user-stories)
 
 ***
