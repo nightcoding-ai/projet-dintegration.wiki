@@ -4,15 +4,19 @@
 ## US 1 : Inscription
 <details>
 </details>
+
 ## US 2 : Connexion
 <details>
 </details>
+
 ## US 3 : Déconnexion
 <details>
 </details>
+
 ## US 4 : Choix du magasin participant
 <details>
 </details>
+
 ## US 5 : Liste des produits
 <details>
 </details>
