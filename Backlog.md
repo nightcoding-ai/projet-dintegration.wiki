@@ -87,18 +87,17 @@ La durée estimée est de 15h ne connaissant pas l'implémentation du service ma
 
 </details>
 
-## US 8 : Lecture de la carte client et ajout des points
+## US 8 : Ajout des points clients
 <details>
 
-## US 8 : En tant qu'utilisateur je souhaite pouvoir scanner ma carte client et pour obtenir des points
+## US 8 : En tant qu'utilisateur je souhaite pouvoir obtenir des points clients
 ### Description
-L'utilisateur qui a finalisé ses achats via bangoo, a la possibilité via une carte client bangoo, de la faire scanner pour obtenir sur son compte bangoo des points, avec ceux-ci pourra obtenir des récompenses dans la boutique.
-
+L'utilisateur qui a finalisé ses achats via bangoo, recevra des points par tranche d'achat
 Scénario 1 : Le paiement est accepté
 Etant donnée le paiement est accepté
-Et que la carte est valide
-Et que le magasin peut scanner la carte
-Alors la personne en caisse scanne la carte. Via le code barre de la carte, le compte correspondant reçoit sur son compte directement des points par tranche d'un certain montant.
+Alors la personne reçoit une notification indiquant le nombre de points reçus sur son compte Bangoo, dépendant de combien a été dépensé
+Scénario 2 : Le paiement est refusé
+Alors la personne est redirigé vers la page du panier, laissant l'opportunité de retenter le paiement.
 </details>
 
 ## US 9 : Ajout d'un nouveau produit
