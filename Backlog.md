@@ -15,18 +15,50 @@
 En tant qu'utilisateur connecté, je souhaite avoir un panier pour y mettre mes achats et sélectionner les produits que je souhaite payer.  
 
 ### Critères d'acceptation : 
-- L'ajout d'un article sera suivi d'une notification
-- L'icone de panier indiquera le nombre d'articles en suspens
 - Le panier affiche les articles avec leur photo, nom et prix
+- L'icone de panier indiquera le nombre d'articles en suspens
 - Le panier permet de cocher les articles que l'on désire payer/retirer
 - Le panier indique le temps restant avant péremption/date de fin de chaque produit
+- L'ajout d'un article sera suivi d'une notification
 
-Afin de réaliser correctement cette User Story, elle sera divisée en plusieurs parties triées par ordre d'importance. Les US suivantes sont écrites en supposant que l'ajout d'articles au panier est fonctionnel.
+Afin de réaliser correctement cette User Story, elle sera divisée en plusieurs parties triées par ordre d'importance.  
+Les US suivantes sont écrites en supposant que l'ajout d'articles au panier est fonctionnel (afficher les noms, prix et photos).
+
+### Durée estimée : 6h
 
 ## User Story 6.1 : nombre d'articles dans le panier
 En tant qu'utilisateur, je souhaite avoir un icone de panier avec le nombre d'articles ajoutés afin de surveiller mes achats.
 
+Le client connecté disposant d'un panier vide ou rempli pourra voir d'un simple coup d'oeil la taille de son panier. Il s'agira d'un icone de caddy, avec une pastille ronde composée d'une police blanche et un fond rouge pour afficher le nombre d'articles.
 
+![Maquette panier avec pastille](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/US%206/panier.png)
+
+### Durée estimée : une journée
+
+## User Story 6.2 : sélectionner les articles
+En tant que client, je souhaite sélectionner les articles que je désire acheter ou retirer de mon panier afin de modifier facilement mes achats.
+
+Lorsque le client ira dans l'onglet panier, il verra une liste des articles ajoutés et il aura la possibilité de les cocher avec une case à gauche de leur description. Une fois le ou les article(s) sélectionné(s), 2 boutons seront disponibles : Supprimer du panier / Payer maintenant.  
+Par défaut, s'il ne sélectionne rien, un bouton "Passer au paiement du panier" sera affiché et il comptabilisera la totalité du panier.
+
+![Maquette Paiement panier](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/US%206/panier_paiement.png)
+
+### Durée estimée : 12 heures
+
+## User Story 6.3 : date de fin du produit
+En tant que client désirant acheter un produit en fin de vie, je souhaite connaitre le temps restant avant qu'il ne soit périmé.
+
+Une indication du temps restant avant la date de fin fournie par le vendeur sera affichée à droite du produit avec une police rouge pour attirer l'attention.
+![Maquette péremption](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/US%206/article.png)
+
+### Durée estimée : 4h
+
+## User Story 6.4 : bannière de notification
+En tant que client connecté, je souhaite avoir une notification qui me confirme l'ajout de l'article dans mon panier.
+
+Lorsque l'article sera ajouté avec succès, une petite banderole verte apparaitra en haut à droite de l'écran pour indiquer que l'article a été ajouté.
+
+### Durée estimée :4h 
 
 </details>
 
