@@ -1,15 +1,7 @@
 # Liste et description des différents types d'utilisateurs
 
 # Liste ordonnées de toutes les User Stories
-## US 7 : En tant qu'utilisateur, je souhaite avec un service de paiement en ligne afin de payer ma commande
-## US 8 : En tant qu'utilisateur je souhaite pouvoir scanner ma carte client et pour obtenir des points
-<details>
 
-[Description de l'US](https://github.com/nightcoding-ai/projet-dintegration/wiki/Backlog#us-n7-)
-
-</details>
-
-# Description suffisante des User Stories
 ## US 6 : Le panier 
 <details>
 En tant qu'utilisateur connecté, je souhaite avoir un panier pour y mettre mes achats et sélectionner les produits que je souhaite payer.  
