@@ -1,6 +1,11 @@
 # Liste et description des différents types d'utilisateurs
 
 # Liste ordonnées de toutes les User Stories
+## US 1 : Inscription
+## US 2 : Connexion
+## US 3 : Déconnexion
+## US 4 : Choix du magasin participant
+## US 5 : Liste des produits
 
 ## US 6 : Le panier 
 <details>
@@ -168,7 +173,7 @@ Un bouton sur lequel appuyer est présent sur la page d'ajout d'un produit afin 
 
 </details>
 
-## US 11 : Historique de commande
+## US 10 : Historique de commande
 
 <details>
 En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les commandes que j'ai passé auparavant.  
@@ -183,7 +188,7 @@ L'utilisateur doit être inscrit et connecté afin d'utiliser cette fonctionnali
 - La colorimétrie décrite doit être respecté 
 - L'historique doit s'afficher de façon clair et précise
 
-## US 11.1 : Détail dans l'historique
+## US 10.1 : Détail dans l'historique
 En tant qu'utilisateur, je souhaite avoir accès au détail de toutes mes commandes.
 
 Une fois que vous arrivez dans l'onglet historique de commande, vous avez la possibilité d'accéder aux détails de chaque commande. Les informations qui y figureront sont :
@@ -193,13 +198,14 @@ Une fois que vous arrivez dans l'onglet historique de commande, vous avez la pos
 - Le mode de paiement
 - Le total
 
-## US 11.2 : Pas d'historique
+## US 10.2 : Pas d'historique
 En tant qu'utilisateur, j'aimerai avoir accès à l'historique malgré que je n'ai pas encore fais de commande.
 
 Dans ce là il ne figure pas de liste des commandes, il y a un un affichage où il est écrit 'Aucunes commandes passées'. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
 </details>
 
-
+## US 11 : Lecteur de codes barres
+## US 12 : Boutique des points clients
 # Lien Trello des User Stories
 
 [Lien](https://trello.com/c/h1geF76H/70-us-07-paiement-en-ligne)
