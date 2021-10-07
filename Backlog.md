@@ -21,9 +21,9 @@
 <details>
 </details>
 
-## US 6 : Le panier 
+## US 6 : Le panier utilisateur
 <details>
-En tant qu'utilisateur connecté, je souhaite avoir un panier pour y mettre mes achats et sélectionner les produits que je souhaite payer.  
+En tant qu'utilisateur connecté, je souhaite avoir un panier pour y mettre mes achats afin de sélectionner les produits que je souhaite payer.  
 
 ### Critères d'acceptation : 
 - Le panier affiche les articles avec leur photo, nom et prix
