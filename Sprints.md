@@ -17,6 +17,12 @@ Sprint n°1
 ## Sprint Retrospective 
 > Responsable : Geoffrey Brogniet
 
+<details>
+<summary>  <u>Déroulement du sprint</u>  </summary>
+
+
+</details>
+
 
 </details>
 
