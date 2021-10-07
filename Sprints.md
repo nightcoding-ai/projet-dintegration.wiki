@@ -20,11 +20,37 @@ Sprint n°1
 <details>
 <summary>  <u>Déroulement du sprint</u>  </summary>
 
+Nous pensons en majorité que le Sprint N°1 s'est bien déroulé, que le groupe était à l'écoute, que le démarrage du projet était bien, la communication également ainsi que la présentation de la démo. Nous pensons aussi que notre backend, notre Trello, notre explication du projet et la page d'accueil fut bien.
+
+Dans les points à changer pour les futurs sprint se trouvent : 
+
+- Trouver un horaire de scrum meeting qui convient à la majorité du groupe.
+- Avoir un avancement plus approfondi.
+- Commencer à travailler sur le projet plus tôt.
+- Une présence de tout le groupe.
+- Une meilleure communication.
 
 </details>
 
 <details>
 <summary>  <u>Le groupe et les résultats </u>  </summary>
+
+Nous pensons, tout le groupe, que les résultats obtenus étaient bons. Nous avons été satisfait de ce que nous avons réalisé. 
+
+En ce qui concerne l'équipe et la relation dans l'équipe, voici un schéma avec légende de ce que nous en pensons : 
+![Graphique sprint n°1 equipe](https://github.com/nightcoding-ai/projet-dintegration/blob/b01ead1f60dad52ca97c3058cb6135e9b6ce5780/Image%20wiki/Images%20pour%20les%20Sprints/Graphique%20%C3%A9quipe%20Sprint%20n%C2%B01.png)
+
+Nous devons donc nous améliorer sur nos relations et sur notre communication pour essayer d'avoir le maximum du groupe convaincu du groupe et de sa relation. 
+
+A propos des méthodes de travail, nous n'avons pas grand chose à dire. Tout fonctionne comme il faut. 
+
+Et enfin, au sujet de la productivité, voici les points qui pourraient aider à l'amélioration de celle-ci : 
+
+- Plus de meetings.
+- Parler à vive voix quand il y a un problème.
+- Travailler ensemble (P2P).
+
+Voici ce qui cloture le sprint retrospective du premier sprint de notre projet d'intégration.
 
 
 </details>
