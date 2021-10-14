@@ -52,6 +52,8 @@ Et enfin, au sujet de la productivité, voici les points qui pourraient aider à
 
 Voici ce qui cloture le sprint retrospective du premier sprint de notre projet d'intégration.
 
+## Sprint review
+La présentation au client s'est bien déroulé pour un début. Il était assez satisfait de l'avancée du projet dans ce qu'il va devenir. La présentation s'est déroulé le 13 octobre et Geoffrey était notre contact client.
 
 </details>
 
