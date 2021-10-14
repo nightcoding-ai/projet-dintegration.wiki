@@ -69,6 +69,30 @@ Malheureusement MongoDB connait quelques défauts, inconvénients qui feraient f
 | MariaDB | - Similaire à MySQL mais totalement Open Source                                                        | - Sécurité et fonctionnalité de sécurité comme Kerberos<br>- Beaucoup d'outils et de nouveaux outils pour faciliter l'utilisation<br>- Très performant                                                                                                                   | - Communauté pas encore grandi donc risque de manque d'informations<br>- Plusieurs lacunes entre les versions de de mise à jour de MariaDB et MySQL                               |
 | PostGreSQL | - Gratuit, Open Source <br>- Hautement extensible | - SQL, donc ce que nous connaissons déjà <br> - Bon support de langage avec Python, Java, Perl, PHP, ...  | - Documentation généralement en anglais, donc pour les personnes ne parlant pas bien anglais cela peut être un frein<br>- Pas disponible par défaut sur tous les hébergeurs<br>- Vitesse de lecture faible |
 
+***
+![Logo Express](https://expressjs.com/images/express-facebook-share.png)
+## Utilisation d'Express JS
+> https://expressjs.com/
+
+### Raisons de l'utilisation 
+
+> Au niveau des application web : 
+```
+Express est une infrastructure d'applications Web Node.js minimaliste et flexible qui fournit 
+un ensemble de fonctionnalités robuste pour les applications Web et mobiles.
+```
+> Au niveau des API
+```
+Grâce à une foule de méthodes utilitaires HTTP et de middleware mise à votre disposition, 
+la création d'une API robuste est simple et rapide.
+```
+> Au niveau des performances
+
+
+```
+Express apporte une couche fine de fonctionnalités d'application Web fondamentales, 
+sans masquer les fonctionnalités de Node.js que vous connaissez et appréciez.
+```
 
 ***
 
