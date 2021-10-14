@@ -14,6 +14,7 @@ Sprint n°1
 ## Sprint Review 
 > Responsable : Nicolas Martou
 <details>
+<summary><u>Déroulement de la "review"</u></summary>
 La présentation au client s'est bien déroulé pour un début. Il était assez satisfait de l'avancée du projet dans ce qu'il va devenir. La présentation s'est déroulé le 13 octobre et Geoffrey était notre contact client.
 </details>
 
