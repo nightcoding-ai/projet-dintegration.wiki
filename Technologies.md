@@ -37,7 +37,37 @@ Les avantages de Node.js sont nombreux et font un contre poids par rapports au d
 
 - Il est assez difficile d'être rapide lorsqu'on code en Node.js. En effet, beaucoup de développeurs affirment trouver ce langage assez lent contrairement à d'autre langages pour avoir le même résultat, souvent comparé à PHP.
 
+***
 
+![logo MongoDB](https://upload.wikimedia.org/wikipedia/fr/thumb/4/45/MongoDB-Logo.svg/langfr-440px-MongoDB-Logo.svg.png)
+
+## Utilisation de MongoDB
+
+> Source : https://fr.wikipedia.org/wiki/MongoDB
+
+MongoDB (de l'anglais humongous qui peut être traduit par « énorme ») est un système de gestion de base de données orienté documents, répartissable sur un nombre quelconque d'ordinateurs et ne nécessitant pas de schéma prédéfini des données. Il est écrit en C++. Le serveur et les outils sont distribués sous licence SSPL, les pilotes sous licence Apache et la documentation sous licence Creative Commons. Il fait partie de la mouvance NoSQL.
+
+## Premières impressions 
+Les premières impressions qu'on a eu au sujet de MongoDB étaient très bonnes. Nous trouvons que l'interface est simple et clair et que le langage NoSQL utilisé ne s'éloigne pas trop voire de ce qu'on connaissait et suffit juste d'apprendre les différences entre le NoSQL et le SQL.
+
+### Avantages
+Les avantages de MongoDB sont très nombreux, ce qui nous a aidé à le choisir pour notre base de données. Premièrement, et ce que ce nous avons essayé de suivre pour toutes les technologies de notre projet, il est gratuit et Open Source. Ensuite il y un accès simple aux données, saisies et récupération. Le langage NoSQL ne s'éloigne pas trop de ce que nous avons appris, ce qui est un plus de rapidité dans la prise en main de l'outil. Il est également compatible avec d'autres systèmes de gestion et les données sont redistribuées sur un cluster donc une plus grande rapidité des données. 
+### Inconvénients
+Malheureusement MongoDB connait quelques défauts, inconvénients qui feraient fuir n'importe qui. Ces inconvénients sont les suivants : 
+
+- Consommation de mémoire interne et baisse de performances des applications.
+
+- Insécurité des données.
+
+-  Processus compliqué à interpréter dans d'autres langages de requête.
+
+## Les autres systèmes de base de données
+
+|         | Différences                                                                                            | Avantages                                                                                                                                                                                                                                                                | Inconvénients                                                                                                                                                                     |
+|---------|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| MySQL   | - Système de gestion le plus populaire<br>- Pilier des logiciels LAMP<br>- Fonctionne sous tout les OS | - Édition communautaire gratuite de MySQL parfaite pour apprendre et commencer une petite entreprise<br>- Syntaxe simple et complexité faible, le style et la structure sont clairs.<br>- Compatible avec le Cloud                                                       | - Pas d'évolutions rapides et définies<br>- Sous license Oracle, donc pas totalement Open Source<br>- Les normes strictes de SQL peuvent être un frein                            |
+| MariaDB | - Similaire à MySQL mais totalement Open Source                                                        | - Sécurité et fonctionnalité de sécurité comme Kerberos<br>- Beaucoup d'outils et de nouveaux outils pour faciliter l'utilisation<br>- Très performant                                                                                                                   | - Communauté pas encore grandi donc risque de manque d'informations<br>- Plusieurs lacunes entre les versions de de mise à jour de MariaDB et MySQL                               |
+| PostGreSQL | - Gratuit, Open Source <br>- Hautement extensible | - SQL, donc ce que nous connaissons déjà <br> - Bon support de langage avec Python, Java, Perl, PHP, ...  | - Documentation généralement en anglais, donc pour les personnes ne parlant pas bien anglais cela peut être un frein<br>- Pas disponible par défaut sur tous les hébergeurs<br>- Vitesse de lecture faible |
 
 
 ***
