@@ -74,7 +74,7 @@ Sprint n°2
 > Responsable : 
 
 ## Daily Scrum Meeting 
-> Responsable : 
+> Responsable : Simon Périquet 
 
 ## Sprint Review 
 > Responsable : 
@@ -98,7 +98,7 @@ Sprint n°3
 > Responsable : 
 
 ## Daily Scrum Meeting 
-> Responsable : 
+> Responsable : Simon Périquet
 
 ## Sprint Review 
 > Responsable : 
