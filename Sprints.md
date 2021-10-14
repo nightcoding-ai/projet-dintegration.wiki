@@ -112,6 +112,7 @@ Sprint n°3
 ***
 # Daily Sprint meetings
 <details>
+
 ## Horaire
 
 Les Daily Sprint meetings sont organisés au nombre de 2 fois par semaine. Les dates sont variables selon les disponibilités de chacun, par défaut ceux-ci sont organisés le lundi après midi (permet de parler de chacun fait depuis le jeudi dernier) et le jeudi matin (permet de parler de chacun  fait depuis lundi). 
