@@ -226,6 +226,16 @@ Dans ce là il ne figure pas de liste des commandes, il y a un un affichage où 
 <details>
 </details>
 
+## US 13 : CGU
+<details>
+En tant qu'utilisateur, je souhaiterais avoir des Conditions Générales d'Utilisation afin de savoir ce que le site prends de mes données et de connaitre mes droits sur le site et l'application.
+
+En tant que client, je souhaiterais avoir des Conditions Générales d'Utilisation afin de me protéger en cas de non conciliation avec un utilisateur. 
+
+Durée estimée : 2h
+Durée de réalisation : 1h57
+</details>
+
 # Lien Trello des User Stories
 
 [Lien](https://trello.com/c/h1geF76H/70-us-07-paiement-en-ligne)
