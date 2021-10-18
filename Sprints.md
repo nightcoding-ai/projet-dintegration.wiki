@@ -7,6 +7,11 @@ Sprint n°1
 
 ## Sprint Planning Meeting :
 > Responsable : Christopher Fauconnier
+<details>
+<summary> <u> Déroulement du sprint planning meeting </u> </summary>
+La création des tâches et users stories a été faite sur plusieurs jours, avec des idées modifiées et un ordre d'importance revus selon les critères du projet et le point de vue du client. Chaque US a été délimitée afin qu'elles soient uniques et ajoutent de la business value.
+
+</details>
 
 ## Daily Scrum Meeting 
 > Responsable : Simon Périquet
