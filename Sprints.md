@@ -88,8 +88,29 @@ La réunion s'est bien passée et nous a permis de fixer les manques et les beso
 ## Daily Scrum Meeting 
 > Responsable : Simon Périquet 
 
+
+### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors ?
+
+Lundi 11 octobre : 
+Le daily scrum meeting a durée 25 minutes en utilisant Discord, nous étions 5 sur 6 présents. Chacun a eu un temps de 5 minutes pour expliquer sur quoi il travaillait et sur les points qui demanderont plus d'attention.
+
+Jeudi 14 octobre : 
+Le daily scrum meeting a durée 20 minutes en utilisant Discord, nous étions 4 sur 6 présents. Après avoir résumé le travail de chacun, un peer programming a été organisé pour chaque partie, frontend et backend.
+
+Lundi 18 octobre : 
+Le daily scrum meeting a durée 23 minutes en utilisant Discord, nous étions 4 sur 6 présents. Les mêmes points que la semaine précédente ont été abordés.
+
+Mercredi 20 octobre : 
+Le daily scrum meeting a durée 20 minutes en utilisant Discord, nous étions 4 sur 6 présents. dernière mise au point sur les avancements avant la démo du lendemain.
+
+
+### Avez-vous eu l'occasion d'organiser parfois des Daily Scrum Meetings ? Alternatives ?
+
+Oui 2 fois par semaine, seulement il était difficile de se retrouver tous les 6 en même temps, même pour une durée courte. En alternative était la discussion textuelle sur Discord.
+
+
 ## Sprint Review 
-> Responsable : 
+> Responsable : Simon Périquet
 
 
 
