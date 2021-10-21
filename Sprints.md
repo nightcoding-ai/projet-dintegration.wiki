@@ -76,7 +76,7 @@ Sprint n°2
 </summary>
 
 ## Sprint Planning Meeting :
-> Responsable : 
+> Responsable : Nicolas Martou
 
 ## Daily Scrum Meeting 
 > Responsable : Simon Périquet 
