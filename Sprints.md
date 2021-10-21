@@ -94,7 +94,45 @@ La réunion s'est bien passée et nous a permis de fixer les manques et les beso
 
 
 ## Sprint Retrospective 
-> Responsable : 
+> Responsable : Geoffrey Brogniet
+
+<details>
+<summary>  <u>Déroulement du sprint</u>  </summary>
+
+Nous pensons en majorité que le Sprint N°2 s'est bien déroulé, comme le sprint 1. La continuation du projet se poursuit comme il devrait. Nous sommes tous toujours motivés ce qui est le plus important. Au niveau backend, l'avancée se fait petit à petit et le frontend suit le backend. 
+
+Dans les points à changer pour les futurs sprint se trouvent : 
+
+- Être à 6 le plus souvent (être en groupe complet)
+- Un avancement du backend plus poussé afin que le frontend puisse avancer aussi
+- Finir les bases du projet
+
+</details>
+
+<details>
+<summary>  <u>Le groupe et les résultats </u>  </summary>
+
+Nous pensons, tout le groupe, que les résultats obtenus étaient bons. Nous avons été satisfait de ce que nous avons réalisé. 
+Malheureusement, pour un membre du groupe le projet et les résultats sont inquiétants. Ce qui va être source d'amélioration afin que tout le monde soit satisfait du travail réalisé. 
+
+En ce qui concerne l'équipe et la relation dans l'équipe, voici un schéma avec légende de ce que nous en pensons : 
+![Graphique sprint n°2 equipe](https://github.com/nightcoding-ai/projet-dintegration/blob/c12bcbe0e532ba9765e90d355e530ec2812ef85e/Maquette%20Wiki/Screenshot%202021-10-21%20at%208.38.52%20AM.png)
+
+Nous devons donc nous améliorer sur nos relations et sur notre communication pour essayer d'avoir le maximum du groupe convaincu du groupe et de sa relation. 
+
+A propos des méthodes de travail, nous n'avons pas grand chose à dire. Tout fonctionne comme il faut. 
+
+Et enfin, au sujet de la productivité, voici les points qui pourraient aider à l'amélioration de celle-ci : 
+
+- Plus de meetings.
+- Essayer de respecter les projets et les échéances du groupe
+- Travailler ensemble (P2P).
+
+Voici ce qui cloture le sprint retrospective du premier sprint de notre projet d'intégration.
+
+</details>
+
+
 </details>
 
 ***
