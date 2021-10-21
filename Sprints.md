@@ -78,6 +78,13 @@ Sprint n°2
 ## Sprint Planning Meeting :
 > Responsable : Nicolas Martou
 
+<Details>
+
+<summary> <u> Déroulement du sprint planning meeting </u> </summary>
+La réunion s'est bien passée et nous a permis de fixer les manques et les besoins de notre application. Le but est aussi de d'avancer voir de finir la formation "fullstack" d'un MERN. Nous fixons d'avancer dans la partie d'inscription et d'ajout de produit. Celles-ci sont essentielles pour la suite du projet car toutes les notions tournent autour d'elles.
+
+</Details>
+
 ## Daily Scrum Meeting 
 > Responsable : Simon Périquet 
 
