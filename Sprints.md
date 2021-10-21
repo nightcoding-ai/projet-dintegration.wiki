@@ -16,6 +16,16 @@ La création des tâches et users stories a été faite sur plusieurs jours, ave
 ## Daily Scrum Meeting 
 > Responsable : Simon Périquet
 
+### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors ?
+
+Aucune date enregistrée. Sinon utilisation de Discord.
+
+
+### Avez-vous eu l'occasion d'organiser parfois des Daily Scrum Meetings ? Alternatives ?
+
+Oui mais pas sous forme de daily sprint meeting mais de discussion plus longue durant les 2 semaines.
+
+
 ## Sprint Review 
 > Responsable : Nicolas Martou
 <details>
