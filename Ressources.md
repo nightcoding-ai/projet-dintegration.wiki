@@ -12,4 +12,4 @@
 
 - https://www.youtube.com/watch?v=Rsv6ce96D-I, Tutoriel branching et Gitflow, consulté le 05/10/2021
 
--https://openbase.com/js/argon2, Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
+- https://openbase.com/js/argon2, Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
