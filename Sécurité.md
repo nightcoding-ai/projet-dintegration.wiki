@@ -1,4 +1,4 @@
-# Sécurité de hashage de mot de passe
+# Sécurité de salement de mot de passe
 Le hashage de mot de passe est une pratique utilisée dans chacun des projets afin de rendre le mot de passe crypté. C'est un algorithme complexe qui modifie la valeur afin que la donnée sensible n'apparaisse pas dans la base de données de manière brut.
 
 <Details>
