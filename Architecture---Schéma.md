@@ -45,4 +45,12 @@ La base de données est une base de données "no sql" c'est-à-dire qu'elle ne r
 
 # Présentation de l'API
 
+<details>
+
+L'API (Application Programming Interface) de notre projet va nous permettre de mettre en place une liaison entre notre base de données et la partie apparente du client ("_front-end_").
+
+Nous avons donc besoin d'une liaison via une route définie dans les fichiers de configuration du "_backend_". Chaque route possède un nom unique afin de mener une ou plusieurs actions, c'est-à-dire que sur une même route possède (pas nécessairement) plusieurs requête différentes (GET, POST, PUT et/ou DELETE). Une fois la route appelé via la partie client, la requête choisie est réalisée sur la base de données.
+
+</details>
+
 # Fonctionnement intéressant au sein du projet
