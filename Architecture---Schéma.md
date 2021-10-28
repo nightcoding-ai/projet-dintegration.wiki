@@ -19,12 +19,22 @@ Le projet en lui même utilise 4 technologies différentes:
 <details>
 
 Comme appris lors de notre projet de bloc 2, nous utilisons les mêmes outils de gestions du temps et des tâches : 
+
 -Clockify : Gestion du temps, permet de visualiser les toutes les parties sur lesquelles les membres du groupe ont travaillé. 
+
 -Trello : Gestion des tâches, choisir les quelles sont prioritaires dans le temps.
+
 -GitHub : Plateforme de partage du code.
-</details
+
+</details>
 
 # Structure du Backend
+
+<details>
+
+</details>
+
+
 
 # Structure et conception de la base de données
 
