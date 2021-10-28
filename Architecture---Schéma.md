@@ -44,7 +44,13 @@ La base de données est une base de données "no sql" c'est-à-dire qu'elle ne r
 # Structure et conception de la base de données
 
 <details>
-![Image de la db](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/database/bangoo%20db.png)
+
+
+[[https://github.com/nightcoding-ai/projet-dintegration/blob/develop/database/bangoo_db_final.png]]
+
+## La conception
+
+Divisée en 3 collections, la collection products est utilisé pour l'affichage des produits proposés et aussi pour les mettre dans le panier de l'utilisateur décrite comme "command", ainsi une liste des produits et commandes seront directement liés à l'utilisateur.
 
 </details>
 
@@ -59,3 +65,7 @@ Nous avons donc besoin d'une liaison via une route définie dans les fichiers de
 </details>
 
 # Fonctionnement intéressant au sein du projet
+
+<details>
+Projet en connexion directe avec un client réel, ici Carrefour. Le projet pourra être utilisé directement par la société.
+</details>
