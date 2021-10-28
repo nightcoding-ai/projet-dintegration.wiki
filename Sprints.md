@@ -123,6 +123,15 @@ Oui 2 fois par semaine, seulement il était difficile de se retrouver tous les 6
 ## Sprint Review 
 > Responsable : Simon Périquet
 
+### Comment s'est passé la démo ? 
+
+La démonstration s'est bien passée, cependant le point de vue de l'importance des user stories a été remise en cause car elle ne respecte pas les demandes prioritaires du client. 
+La sécurité est un point faible lors de la démo.
+
+### Quel est l'impact sur le projet ? Quel est l'avis du client ?
+
+Impact positif sur le projet, il nous permet de connaître la direction que nous devons prendre. Il serait cependant mieux d'être tous présents lors de la présentation.
+
 
 
 ## Sprint Retrospective 
