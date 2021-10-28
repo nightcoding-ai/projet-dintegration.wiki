@@ -43,6 +43,11 @@ La base de données est une base de données "no sql" c'est-à-dire qu'elle ne r
 
 # Structure et conception de la base de données
 
+<details>
+![Image de la db](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/database/bangoo%20db.png)
+
+</details>
+
 # Présentation de l'API
 
 <details>
