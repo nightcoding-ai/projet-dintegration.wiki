@@ -26,11 +26,16 @@ Comme appris lors de notre projet de bloc 2, nous utilisons les mêmes outils de
 
 -GitHub : Plateforme de partage du code.
 
+Au niveau du code, les noms des fonctions, fichiers respectent les bonnes pratiques du développement.
+
 </details>
 
 # Structure du Backend
 
 <details>
+
+La base de données est une base de données "no sql" c'est-à-dire qu'elle ne repose pas sur des tables et des liaisons de tables. Elle se repose sur le principe de documents JSON, une table est appelée collection et un élément de la table est un document.
+
 
 </details>
 
