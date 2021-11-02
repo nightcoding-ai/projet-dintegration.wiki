@@ -1,6 +1,8 @@
 # Frontend
 - https://www.toptal.com/react-native/react-native-camera-tutorial, Tutoriel de création d'un code scanner sous React, consutlé le 07/10/2021
 - https://medium.com/@dinukadilshanfernando/implementing-a-barcode-scanner-by-using-react-native-camera-b170de4b7f51, Tutoriel de création d'un code scanner sous React, consulté le 07/10/2021
+- https://www.digitalocean.com/community/tutorials/react-modal-component, Tutoriel pour mettre en place une pop-up d'un formulaire, consulté le 02/11/2021
+- https://getbootstrap.com/docs/5.1/getting-started/introduction/, Documentation de Bootstrap, consulté le 02/11/2021
 
 # Backend
 - https://openbase.com/js/argon2, Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
