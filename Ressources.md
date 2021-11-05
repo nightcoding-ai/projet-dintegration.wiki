@@ -5,6 +5,8 @@
 - https://getbootstrap.com/docs/5.1/getting-started/introduction/, Documentation de Bootstrap, consulté le 02/11/2021
 - https://fr.reactjs.org/docs/getting-started.html, Documentation de React, consulté le 02/11/2021
 - https://stackoverflow.com/questions/51428656/cannot-read-property-state-of-undefined-in-reactjs-gatsby/51428703, Aide sur bind dans React, consulté le 02/11/2021
+- https://www.javatpoint.com/react-axios-delete-request-example, Ressource sur les requêtes axios, consulté le 05/11/2021
+- https://jasonwatmore.com/post/2021/04/23/react-axios-http-delete-request-examples, Ressource sur les requêtes axios, consulté le 05/11/2021
 
 # Backend
 - https://openbase.com/js/argon2, Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
@@ -14,6 +16,9 @@
 
 # Mobile
 - https://openclassrooms.com/fr/courses/4902061-developpez-une-application-mobile-react-native, Tutoriel de création d'une application sous React Native, consulté le 27/10/2021
+
+# GitHub
+- https://www.varonis.com/blog/git-branching/, Explication sur le merging Git, consulté le 05/11/2021
 
 # Base de données
 
