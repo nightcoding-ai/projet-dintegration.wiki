@@ -199,21 +199,21 @@ Version web
 Version mobile
 ![Mobile](https://cdn.discordapp.com/attachments/888019915175497809/893058748426379265/Schema_GSM.png)
 
-### US 9.1 Ajout des données dans les champs
+### US 9.1 : Ajout des données dans les champs
 En tant que commerçant, je souhaites pouvoir ajouter les informations écrites nécessaire à l'inscription du produit.
 
 Les champs écrits disponibles doivent correspondre au nom du produit, sa date de péremption et son prix.
 
-### US 9.2 En tant que commerçant, je souhaites pouvoir être dirigé vers la caméra du téléphone afin de prendre une photographie du produit
+### US 9.2 : En tant que commerçant, je souhaites pouvoir être dirigé vers la caméra du téléphone afin de prendre une photographie du produit
 Un bouton sur le programme mobile doit exister afin de rediriger l'utilisateur vers la caméra du téléphone de l'utilisateur afin de pouvoir prendre la photo voulue à mettre en valeur pour le produit.
 
-### US 9.3 En tant que commerçant, je souhaites récupérer l'image prise en photo dans la US 9.2 afin de remplir le champ nécessaire à l'envoie des données.
+### US 9.3 : En tant que commerçant, je souhaites récupérer l'image prise en photo dans la US 9.2 afin de remplir le champ nécessaire à l'envoie des données.
 Dès que la photographie prise est bonne, le programme doit rediriger l'utilisateur vers la page de création précédente avec les données déjà enregistrées précédemment. Durant la redirection, le programme doit récupérer l'image afin de l'enregistrer dans le modules stockant l'image.
 
-### US 9.4 En tant que commerçant, je souhaites pouvoir récupérer un fichier image afin de le compter comme l'image de présentation du produit
+### US 9.4 : En tant que commerçant, je souhaites pouvoir récupérer un fichier image afin de le compter comme l'image de présentation du produit
 L'objectif de cette US est d'avoir un bouton permettant la recherche d'une image dans les fichiers de l'appareil (ordinateur ou téléphone) afin de retrouver l'image voulue pour présenter le produit.
 
-### US 9.5 En tant que commerçant, je souhaites pouvoir envoyer les données des champs du formulaire afin de les enregistrer dans la base de données
+### US 9.5 : En tant que commerçant, je souhaites pouvoir envoyer les données des champs du formulaire afin de les enregistrer dans la base de données
 Un bouton sur lequel appuyer est présent sur la page d'ajout d'un produit afin de sélectionner les données des champs et les envoyer au format adéquat de la base de données afin qu'elle les reçoivent correctement.
 
 ## US 10 : Déconnexion
