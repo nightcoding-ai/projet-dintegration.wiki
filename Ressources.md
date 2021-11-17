@@ -63,3 +63,6 @@
 
 # Méthode de travail
 - https://www.youtube.com/watch?v=Rsv6ce96D-I, Tutoriel branching et Gitflow, consulté le 05/10/2021
+
+# Autre
+- https://www.un.org/sustainabledevelopment/fr/objectifs-de-developpement-durable/, ODD de l'ONU, consulté le 17/11/2021
