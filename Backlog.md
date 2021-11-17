@@ -1,9 +1,18 @@
 # Liste et description des différents types d'utilisateurs
+- Utilisateur connecté : client ou commerçant possédant un compte et étant connecté à notre base de données.
+- Utilisateur non-connecté : visiteur ne possédant pas de compte dans notre base de données ou déconnecté.
+- Commerçant : utilisateur commerçant identifié en tant que vendeur et disposant d'options différentes de celles d'un utilisateur connecté.
 
 # Liste ordonnées de toutes les User Stories
 ## US 1 : Liste des produits
 En tant qu'utilisateur non connecté ou connecté je souhaite avoir accès à la liste des produits proposés sur le site.
 
+### User Story 1.4 : bannière de notification
+En tant que client connecté, je souhaite avoir une notification qui me confirme l'ajout de l'article dans mon panier.
+
+Lorsque l'article sera ajouté avec succès, une petite banderole verte apparaitra en haut à droite de l'écran pour indiquer que l'article a été ajouté.
+
+### Durée estimée :4h
 Cette fonction est utilisée afin d'afficher une liste des produits disponibles sur le marché du site et donc "faire son marché".
 
 ## US 2 : Le panier utilisateur
@@ -20,14 +29,12 @@ En tant qu'utilisateur connecté, je souhaite avoir un panier pour y mettre mes 
 
 - Le panier indique le temps restant avant péremption/date de fin de chaque produit
 
-- L'ajout d'un article sera suivi d'une notification
-
 Afin de réaliser correctement cette User Story, elle sera divisée en plusieurs parties triées par ordre d'importance.
 Les US suivantes sont écrites en supposant que l'ajout d'articles au panier est fonctionnel (afficher les noms, prix et photos).
 
 ### Durée estimée : 6h
 
-## User Story 6.1 : nombre d'articles dans le panier
+### User Story 2.1 : nombre d'articles dans le panier
 En tant qu'utilisateur, je souhaite avoir un icone de panier avec le nombre d'articles ajoutés afin de surveiller mes achats.
 
 Le client connecté disposant d'un panier vide ou rempli pourra voir d'un simple coup d'oeil la taille de son panier. Il s'agira d'un icone de caddy, avec une pastille ronde composée d'une police blanche et un fond rouge pour afficher le nombre d'articles.
@@ -54,14 +61,6 @@ Une indication du temps restant avant la date de fin fournie par le vendeur sera
 
 ### Durée estimée : 4h
 
-### User Story 2.4 : bannière de notification
-En tant que client connecté, je souhaite avoir une notification qui me confirme l'ajout de l'article dans mon panier.
-
-Lorsque l'article sera ajouté avec succès, une petite banderole verte apparaitra en haut à droite de l'écran pour indiquer que l'article a été ajouté.
-
-### Durée estimée :4h
-
-
 ## US 3 : Inscription
 En tant qu'utilisateur non connecté, je souhaite m'inscrire sur le site.
 
@@ -71,8 +70,6 @@ Le but de cette US est d'inscrire toutes les données d'un nouvel utilisateur da
 En tant qu'utilisateur non connecté, je souhaite me connecter à mon compte utilisateur sur le site.
 
 L'utilisateur doit s'authentifier avec les informations données à l'inscription afin d'informer et de vérifier que l'utilisateur soit bien lui et d'accéder aux fonctionnalités du site réservés aux utilisateurs connectés.
-
-## US 4 : Choix du magasin participant
 
 ## US 5 : Paiement en ligne
 
@@ -139,14 +136,19 @@ US 6 : En tant qu'utilisateur je souhaite pouvoir obtenir des points clients
 ### Description
 L'utilisateur qui a finalisé ses achats via bangoo, recevra des points par tranche d'achat
 Scénario 1 : Le paiement est accepté
-Etant donnée le paiement est accepté
 Alors la personne reçoit une notification indiquant le nombre de points reçus sur son compte Bangoo, dépendant de combien a été dépensé
 Scénario 2 : Le paiement est refusé
 Alors la personne est redirigé vers la page du panier, laissant l'opportunité de retenter le paiement.
 
 
-## US 8 : Historique de commande
+## US 7 : Boutique des points clients
 
+En tant qu'utilisateur connecté, je souhaite dépenser mes points clients afin d'être récompensé par mes achats sur le site. 
+
+### Description
+Un onglet boutique sera disponible et permettra d'échanger ses points contre un code promo applicable sur un ou plusieurs produits.
+
+## US 8 : Historique de commande
 
 En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les commandes que j'ai passé auparavant.
 
@@ -171,9 +173,9 @@ Une fois que vous arrivez dans l'onglet historique de commande, vous avez la pos
 - Le total
 
 ### US 8.2 : Pas d'historique
-En tant qu'utilisateur, j'aimerai avoir accès à l'historique malgré que je n'ai pas encore fais de commande.
+En tant qu'utilisateur, j'aimerai avoir accès à l'historique malgré que je n'ai pas encore fait de commande.
 
-Dans ce là il ne figure pas de liste des commandes, il y a un un affichage où il est écrit 'Aucunes commandes passées'. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
+Dans ce cas là il ne figure pas de liste des commandes, il y a un un affichage où il est écrit 'Aucunes commandes passées'. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
 
 
 ## US 9 : Ajout d'un nouveau produit
@@ -221,11 +223,11 @@ L'utilisateur connecté doit pouvoir se déconnecter du site afin d'empêcher le
 
 ## US 11 : Lecteur de codes barres
 
+## US 12 : Application téléphone 
+En tant qu'utilisateur, je souhaite pouvoir accéder facilement et partout à mon compte Bangoo afin d'acheter des produits en déplacement.
 
-
-## US 12 : Boutique des points clients
-
-
+### Description
+L'application React Native permettra de télécharger l'application sur un store mobile (Google Play Store ou App Store) pour optimiser l'affichage et l'utilisation du site par rapport à sa version web.
 
 ## US 13 : CGU
 
