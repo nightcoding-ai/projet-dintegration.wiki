@@ -202,11 +202,13 @@ Sprint n°3
 > Responsable : 
 </details>
 
+
+# Sprint n°3 - 11 novembre au 25 novembre
+
 ***
 # Daily Scrum meetings
 <details>
 
-# Sprint n°3 - 11 novembre au 25 novembre
 
 ## Horaire
 
