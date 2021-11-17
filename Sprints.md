@@ -178,7 +178,9 @@ Voici ce qui cloture le sprint retrospective du premier sprint de notre projet d
 
 ***
 
-# Sprint n°3 - 21 octobre au 4 novembre
+# Sprint n°3 - 21 octobre au 11 novembre 
+
+> Démo faites les 9 novembre car le 11 tombait le jeudi
 
 <details>
 <summary>
@@ -204,6 +206,8 @@ Sprint n°3
 # Daily Scrum meetings
 <details>
 
+# Sprint n°3 - 11 novembre au 25 novembre
+
 ## Horaire
 
 Les Daily Sprint meetings sont organisés au nombre de 2 fois par semaine. Les dates sont variables selon les disponibilités de chacun, par défaut ceux-ci sont organisés le lundi après midi (permet de parler de chacun fait depuis le jeudi dernier) et le jeudi matin (permet de parler de chacun  fait depuis lundi). 
@@ -212,3 +216,4 @@ Les Daily Sprint meetings sont organisés au nombre de 2 fois par semaine. Les d
 
 Ils sont organisés sous-forme de discussion libre d'environ 20-25 minutes, où chacun a un temps de paroles équivalent.
 </details>
+
