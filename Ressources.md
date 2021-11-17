@@ -40,29 +40,52 @@
 > site : jasonwatmore.com
 
 # Backend
-- https://openbase.com/js/argon2, Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
+- [Salement de mot de passe](https://openbase.com/js/argon2)
+> Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
+
+> Site : openbase.com
 
 # Fullstack
-- https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb, Tutoriel d'utilisation d'un MERN, consulté le 27/10/2021
+- [Formation MERN](https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb)
+> Tutoriel d'utilisation d'un MERN, consulté le 27/10/2021
+
+> Site : openclassroom.com
 
 # Mobile
-- https://openclassrooms.com/fr/courses/4902061-developpez-une-application-mobile-react-native, Tutoriel de création d'une application sous React Native, consulté le 27/10/2021
+- [Formation React Native](https://openclassrooms.com/fr/courses/4902061-developpez-une-application-mobile-react-native)
+> Tutoriel de création d'une application sous React Native, consulté le 27/10/2021
+
+> Site : openclassroom.com
 
 # GitHub
-- https://www.varonis.com/blog/git-branching/, Explication sur le merging Git, consulté le 05/11/2021
+- [Merging Git](https://www.varonis.com/blog/git-branching/, Explication sur le merging Git)
+> consulté le 05/11/2021
+
+> Site : varonis.com
 
 # Base de données
 
 
 # Testing
-- https://github.com/mochajs/mocha-examples, Exemple de testing JS, consulté le 27/10/2021
-- https://medium.com/codeclan/testing-react-with-jest-and-enzyme-20505fec4675, Liaison React and Enzyme, consulté le 27/10/2021
-- https://blog.logrocket.com/top-testing-libraries-for-react-in-2021/, Liste des bibliothèques populaires, consulté le 27/10/2021
-- https://blog.bitsrc.io/7-react-testing-libraries-you-should-know-b20ca97422a4, Liste de bibliothèques utiles, consulté le 27/10/2021
-- https://medium.com/wesionary-team/react-testing-library-vs-enzyme-afd29db380ac, Comparaison bilbiothèques tests end-to-end, consulté le 27/10/2021
+- [Testing JS de Mocha](https://github.com/mochajs/mocha-examples)
+> Exemple de testing JS, consulté le 27/10/2021
+
+- [Testing avec Jest](https://medium.com/codeclan/testing-react-with-jest-and-enzyme-20505fec4675)
+> Liaison React and Enzyme, consulté le 27/10/2021
+
+- [Top testing pour React](https://blog.logrocket.com/top-testing-libraries-for-react-in-2021/)
+> Liste des bibliothèques populaires, consulté le 27/10/2021
+
+- [Utile testing pour React](https://blog.bitsrc.io/7-react-testing-libraries-you-should-know-b20ca97422a4)
+> Liste de bibliothèques utiles, consulté le 27/10/2021
+
+- [End-to-End](https://medium.com/wesionary-team/react-testing-library-vs-enzyme-afd29db380ac)
+> Comparaison bilbiothèques tests end-to-end, consulté le 27/10/2021
 
 # Méthode de travail
-- https://www.youtube.com/watch?v=Rsv6ce96D-I, Tutoriel branching et Gitflow, consulté le 05/10/2021
+- [Branching et Gitflow](https://www.youtube.com/watch?v=Rsv6ce96D-I)
+> Tutoriel branching et Gitflow, consulté le 05/10/2021
 
 # Autre
-- https://www.un.org/sustainabledevelopment/fr/objectifs-de-developpement-durable/, ODD de l'ONU, consulté le 17/11/2021
+- [ODD](https://www.un.org/sustainabledevelopment/fr/objectifs-de-developpement-durable/)
+> ODD de l'ONU, consulté le 17/11/2021
