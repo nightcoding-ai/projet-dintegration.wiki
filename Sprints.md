@@ -1,42 +1,39 @@
 # Sprint n°1 - 23 septembre au 7 octobre
 
-<details>
-<summary>
-Sprint n°1
-</summary>
-
 ## Sprint Planning Meeting :
 > Responsable : Christopher Fauconnier
-<details>
+
 <summary> <u> Déroulement du sprint planning meeting </u> </summary>
+
 La création des tâches et users stories a été faite sur plusieurs jours, avec des idées modifiées et un ordre d'importance revus selon les critères du projet et le point de vue du client. Chaque US a été délimitée afin qu'elles soient uniques et ajoutent de la business value.
 
-</details>
+
 
 ## Daily Scrum Meeting 
 > Responsable : Simon Périquet
 
-### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors ?
+<summary> <u>Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors ?</u> </summary>
 
 Aucune date enregistrée. Sinon utilisation de Discord.
 
 
-### Avez-vous eu l'occasion d'organiser parfois des Daily Scrum Meetings ? Alternatives ?
+<summary> <u>Avez-vous eu l'occasion d'organiser parfois des Daily Scrum Meetings ? Alternatives ?</u> </summary>
 
 Oui mais pas sous forme de daily sprint meeting mais de discussion plus longue durant les 2 semaines.
 
 
 ## Sprint Review 
 > Responsable : Nicolas Martou
-<details>
-<summary><u>Déroulement de la "review"</u></summary>
+
+<summary> <u>Déroulement de la "review"</u>  </summary>
+
 La présentation au client s'est bien déroulé pour un début. Il était assez satisfait de l'avancée du projet dans ce qu'il va devenir. La présentation s'est déroulé le 13 octobre et Geoffrey était notre contact client.
-</details>
+
 
 ## Sprint Retrospective 
 > Responsable : Geoffrey Brogniet
 
-<details>
+
 <summary>  <u>Déroulement du sprint</u>  </summary>
 
 Nous pensons en majorité que le Sprint N°1 s'est bien déroulé, que le groupe était à l'écoute, que le démarrage du projet était bien, la communication également ainsi que la présentation de la démo. Nous pensons aussi que notre backend, notre Trello, notre explication du projet et la page d'accueil fut bien.
@@ -49,9 +46,8 @@ Dans les points à changer pour les futurs sprint se trouvent :
 - Une présence de tout le groupe.
 - Une meilleure communication.
 
-</details>
 
-<details>
+
 <summary>  <u>Le groupe et les résultats </u>  </summary>
 
 Nous pensons, tout le groupe, que les résultats obtenus étaient bons. Nous avons été satisfait de ce que nous avons réalisé. 
@@ -71,19 +67,10 @@ Et enfin, au sujet de la productivité, voici les points qui pourraient aider à
 
 Voici ce qui cloture le sprint retrospective du premier sprint de notre projet d'intégration.
 
-</details>
-
-
-</details>
 
 ***
 
 # Sprint n°2 - 7 octobre au 21 octobre
-
-<details>
-<summary>
-Sprint n°2
-</summary>
 
 ## Sprint Planning Meeting :
 > Responsable : Nicolas Martou
@@ -100,7 +87,7 @@ Nous avons décidés qu'au niveau de l'organisation générale du groupe nous so
 > Responsable : Simon Périquet 
 
 
-### Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors ?
+<summary> <u> Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors ? </u></summary>
 
 Lundi 11 octobre : 
 Le daily scrum meeting a durée 25 minutes en utilisant Discord, nous étions 5 sur 6 présents. Chacun a eu un temps de 5 minutes pour expliquer sur quoi il travaillait et sur les points qui demanderont plus d'attention.
@@ -115,7 +102,7 @@ Mercredi 20 octobre :
 Le daily scrum meeting a durée 20 minutes en utilisant Discord, nous étions 4 sur 6 présents. dernière mise au point sur les avancements avant la démo du lendemain.
 
 
-### Avez-vous eu l'occasion d'organiser parfois des Daily Scrum Meetings ? Alternatives ?
+<summary> <u> Avez-vous eu l'occasion d'organiser parfois des Daily Scrum Meetings ? Alternatives ? </u> </summary>
 
 Oui 2 fois par semaine, seulement il était difficile de se retrouver tous les 6 en même temps, même pour une durée courte. En alternative était la discussion textuelle sur Discord.
 
@@ -123,12 +110,12 @@ Oui 2 fois par semaine, seulement il était difficile de se retrouver tous les 6
 ## Sprint Review 
 > Responsable : Simon Périquet
 
-### Comment s'est passé la démo ? 
+<summary> <u> Comment s'est passé la démo ? </u> </summary>
 
 La démonstration s'est bien passée, cependant le point de vue de l'importance des user stories a été remise en cause car elle ne respecte pas les demandes prioritaires du client. 
 La sécurité est un point faible lors de la démo.
 
-### Quel est l'impact sur le projet ? Quel est l'avis du client ?
+<summary><u> Quel est l'impact sur le projet ? Quel est l'avis du client ? </u></summary>
 
 Impact positif sur le projet, il nous permet de connaître la direction que nous devons prendre. Il serait cependant mieux d'être tous présents lors de la présentation.
 
@@ -137,7 +124,6 @@ Impact positif sur le projet, il nous permet de connaître la direction que nous
 ## Sprint Retrospective 
 > Responsable : Geoffrey Brogniet
 
-<details>
 <summary>  <u>Déroulement du sprint</u>  </summary>
 
 Nous pensons en majorité que le Sprint N°2 s'est bien déroulé, comme le sprint 1. La continuation du projet se poursuit comme il devrait. Nous sommes tous toujours motivés ce qui est le plus important. Au niveau backend, l'avancée se fait petit à petit et le frontend suit le backend. 
@@ -148,9 +134,7 @@ Dans les points à changer pour les futurs sprint se trouvent :
 - Un avancement du backend plus poussé afin que le frontend puisse avancer aussi
 - Finir les bases du projet
 
-</details>
 
-<details>
 <summary>  <u>Le groupe et les résultats </u>  </summary>
 
 Nous pensons, tout le groupe, que les résultats obtenus étaient bons. Nous avons été satisfait de ce que nous avons réalisé. 
@@ -171,10 +155,7 @@ Et enfin, au sujet de la productivité, voici les points qui pourraient aider à
 
 Voici ce qui cloture le sprint retrospective du premier sprint de notre projet d'intégration.
 
-</details>
 
-
-</details>
 
 ***
 
@@ -182,10 +163,7 @@ Voici ce qui cloture le sprint retrospective du premier sprint de notre projet d
 
 > Démo faites les 9 novembre car le 11 tombait le jeudi
 
-<details>
-<summary>
-Sprint n°3
-</summary>
+
 
 ## Sprint Planning Meeting :
 > Responsable : 
@@ -200,14 +178,29 @@ Sprint n°3
 
 ## Sprint Retrospective 
 > Responsable : 
-</details>
 
 
-# Sprint n°3 - 11 novembre au 25 novembre
+***
+# Sprint n°4 - 11 novembre au 25 novembre
+
+
+## Sprint Planning Meeting :
+> Responsable : 
+
+## Daily Scrum Meeting 
+> Responsable : Simon Périquet
+
+## Sprint Review 
+> Responsable : 
+
+
+
+## Sprint Retrospective 
+> Responsable : 
 
 ***
 # Daily Scrum meetings
-<details>
+
 
 
 ## Horaire
@@ -217,5 +210,5 @@ Les Daily Sprint meetings sont organisés au nombre de 2 fois par semaine. Les d
 ## Organisation d'un Daily Scrum Meeting
 
 Ils sont organisés sous-forme de discussion libre d'environ 20-25 minutes, où chacun a un temps de paroles équivalent.
-</details>
+
 
