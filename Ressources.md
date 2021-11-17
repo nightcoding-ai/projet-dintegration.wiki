@@ -1,12 +1,43 @@
 # Frontend
-- https://www.toptal.com/react-native/react-native-camera-tutorial, Tutoriel de création d'un code scanner sous React, consutlé le 07/10/2021
-- https://medium.com/@dinukadilshanfernando/implementing-a-barcode-scanner-by-using-react-native-camera-b170de4b7f51, Tutoriel de création d'un code scanner sous React, consulté le 07/10/2021
-- https://www.digitalocean.com/community/tutorials/react-modal-component, Tutoriel pour mettre en place une pop-up d'un formulaire, consulté le 02/11/2021
-- https://getbootstrap.com/docs/5.1/getting-started/introduction/, Documentation de Bootstrap, consulté le 02/11/2021
-- https://fr.reactjs.org/docs/getting-started.html, Documentation de React, consulté le 02/11/2021
-- https://stackoverflow.com/questions/51428656/cannot-read-property-state-of-undefined-in-reactjs-gatsby/51428703, Aide sur bind dans React, consulté le 02/11/2021
-- https://www.javatpoint.com/react-axios-delete-request-example, Ressource sur les requêtes axios, consulté le 05/11/2021
-- https://jasonwatmore.com/post/2021/04/23/react-axios-http-delete-request-examples, Ressource sur les requêtes axios, consulté le 05/11/2021
+- [React native camera tutorial](https://www.toptal.com/react-native/react-native-camera-tutorial)  
+> Tutoriel de création d'un code scanner sous React, consutlé le 07/10/2021
+
+> Site : toptal.com
+
+- [Implémentation d'un scanner barcode](https://medium.com/@dinukadilshanfernando/implementing-a-barcode-scanner-by-using-react-native-camera-b170de4b7f51)
+> Tutoriel de création d'un code scanner sous React, consulté le 07/10/2021
+
+> Site : medium.com
+
+- [React Modal Component](https://www.digitalocean.com/community/tutorials/react-modal-component)
+> Tutoriel pour mettre en place une pop-up d'un formulaire, consulté le 02/11/2021
+
+> Site : digitalocean.com
+
+- [bootstrap](https://getbootstrap.com/docs/5.1/getting-started/introduction/)
+> Documentation de Bootstrap, consulté le 02/11/2021
+
+> Site : getbootstrap.com
+
+- [React](https://fr.reactjs.org/docs/getting-started.html)
+> Documentation de React, consulté le 02/11/2021
+
+> site : fr.reactjs.org
+
+- [Bind et React](https://stackoverflow.com/questions/51428656/cannot-read-property-state-of-undefined-in-reactjs-gatsby/51428703)
+> Aide sur bind dans React, consulté le 02/11/2021
+
+> site : stachoverflow.com
+
+- [Axios](https://www.javatpoint.com/react-axios-delete-request-example)
+> Ressource sur les requêtes axios, consulté le 05/11/2021
+
+> site : javapoint.com
+
+- [Axios](https://jasonwatmore.com/post/2021/04/23/react-axios-http-delete-request-examples)
+> Ressource sur les requêtes axios, consulté le 05/11/2021
+
+> site : jasonwatmore.com
 
 # Backend
 - https://openbase.com/js/argon2, Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
