@@ -1,7 +1,6 @@
 # Sécurité de salement de mot de passe
 Le hashage de mot de passe est une pratique utilisée dans chacun des projets afin de rendre le mot de passe crypté. C'est un algorithme complexe qui modifie la valeur afin que la donnée sensible n'apparaisse pas dans la base de données de manière brut.
 
-<Details>
 Nous utiliserons un algorithme du nom de "<a href="https://openbase.com/js/argon2/documentation">argon-2</a>" qui nous est conseillé par le site openbase*. Parmi la liste présente, celui-ci était le mieux coté grâce à sa bonne documentation, sa simplicité de mise en place et son efficacité. Cet algorithme présente des mise à jour fréquentes (9 par an en moyenne). Il est récent (2015) et cela permet une fiabilité grâce au peu d'années d'existence qu'il présente. Il est loin d'égaler le nombre d'utilisation de Bcrypt et de part cette raison ça ne le rend pas la première cible des hacker.
 
 <br>*: Site internet permettant de retrouver un ensemble de "package" différents et utile dans différents contextes. Il est utile dans la recherche de package spécifique répondant à un besoin demandé.
@@ -14,27 +13,22 @@ Voici un comparatif avec d'autres algorithme de hashage :
 | MD5 | Une bonne documentation. Malgré le fait qu'il soit dépassé, il est encore très utilisé. | Il existe depuis 1991 et est dépassé depuis 2004. Il est plus considéré comme "_impropre à toute utilisation en cryptographie ou en sécurité_" (<a href="https://fr.wikipedia.org/wiki/MD5">2</a>). Il possède très peu de version (une par an). |
 | Object-hash | Il est très populaire et supporte sha1 (par défaut), MD5, passthrough. Il possède de nombreuses mise à jour et une documentation complète (<a href="https://openbase.com/js/object-hash">3</a>) | Sa forte utilisation fait de lui une plus grande cible. |
 
-</Details>
 
 # Sécurité de l'API
 L'API est une partie importante dans la gestion des données car elle permet le transfert de données entre le client et la base de données. Si celle-ci n'est pas sécurisée, les hackers potentiels peuvent avoir plus facilement accès à des données sensibles.
 
-<Details>
 
 Afin de sécuriser notre API, nous allons utiliser JWT (<a href="https://jwt.io/">JSON Web Tokens</a>) qui nous permet de transférer de manière sécurisée des objets JSON. "_Les JWT peuvent être signés à l'aide d'un secret (avec l' algorithme HMAC ) ou d'une paire de clés publique/privée utilisant RSA ou ECDSA._"
 
-</Details>
 
 # Sécurité de la base de données
 La base de données est le stockage des données relatives à notre plateforme et celle-ci contient l'ensemble des données utile à notre "business". Celle-ci doit être sécurisé de quelque manière que ce soit.
 
-<Details>
 
 - Nous utilisons <a href="https://mongoosejs.com/">mongoose</a> qui est un ODM (Object Document Mapper) et permet donc le traitement de requête (de document) à la base de données. "_Vous utiliseriez un ODM pour effectuer la traduction entre vos objets en code et la représentation des données par le document_" (<a href="https://www.it-swarm-fr.com/fr/database/quelle-est-la-difference-entre-un-orm-et-un-odm/1069467906/">4</a>). Cet ODM possède une grande quantité de version et donc de révisions. Il possède une forte note et est très fréquent dans l'utilisation d'un MERN (MongoDB Express React NodeJS). Sa documentation est riche et facile d'utilisation.
 
 - Pour sécuriser la DB, nous devons limiter l'accès afin de réduire les risques d'utilisation de personne malveillantes. Nous utilisons donc un personne unique ayant les droits de lecture et d'écriture dans la base de données. 
 
-</Details>
 
 # Sécurité HTTP
 
