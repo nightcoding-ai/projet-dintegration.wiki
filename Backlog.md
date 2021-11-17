@@ -1,27 +1,12 @@
 # Liste et description des différents types d'utilisateurs
 
 # Liste ordonnées de toutes les User Stories
-## US 1 : Inscription
+## US 1 : Liste des produits
+En tant qu'utilisateur non connecté ou connecté je souhaite avoir accès à la liste des produits proposés sur le site.
 
+Cette fonction est utilisée afin d'afficher une liste des produits disponibles sur le marché du site et donc "faire son marché".
 
-
-## US 2 : Connexion
-
-
-
-## US 3 : Déconnexion
-
-
-
-## US 4 : Choix du magasin participant
-
-
-
-## US 5 : Liste des produits
-
-
-
-## US 6 : Le panier utilisateur
+## US 2 : Le panier utilisateur
 
 En tant qu'utilisateur connecté, je souhaite avoir un panier pour y mettre mes achats afin de sélectionner les produits que je souhaite payer.
 
@@ -51,7 +36,7 @@ Le client connecté disposant d'un panier vide ou rempli pourra voir d'un simple
 
 ### Durée estimée : une journée
 
-### User Story 6.2 : sélectionner les articles
+### User Story 2.2 : sélectionner les articles
 En tant que client, je souhaite sélectionner les articles que je désire acheter ou retirer de mon panier afin de modifier facilement mes achats.
 
 Lorsque le client ira dans l'onglet panier, il verra une liste des articles ajoutés et il aura la possibilité de les cocher avec une case à gauche de leur description. Une fois le ou les article(s) sélectionné(s), 2 boutons seront disponibles : Supprimer du panier / Payer maintenant.
@@ -61,7 +46,7 @@ Par défaut, s'il ne sélectionne rien, un bouton "Passer au paiement du panier"
 
 ### Durée estimée : 12 heures
 
-### User Story 6.3 : date de fin du produit
+### User Story 2.3 : date de fin du produit
 En tant que client désirant acheter un produit en fin de vie, je souhaite connaitre le temps restant avant qu'il ne soit périmé.
 
 Une indication du temps restant avant la date de fin fournie par le vendeur sera affichée à droite du produit avec une police rouge pour attirer l'attention.
@@ -69,7 +54,7 @@ Une indication du temps restant avant la date de fin fournie par le vendeur sera
 
 ### Durée estimée : 4h
 
-### User Story 6.4 : bannière de notification
+### User Story 2.4 : bannière de notification
 En tant que client connecté, je souhaite avoir une notification qui me confirme l'ajout de l'article dans mon panier.
 
 Lorsque l'article sera ajouté avec succès, une petite banderole verte apparaitra en haut à droite de l'écran pour indiquer que l'article a été ajouté.
@@ -77,8 +62,19 @@ Lorsque l'article sera ajouté avec succès, une petite banderole verte apparait
 ### Durée estimée :4h
 
 
+## US 3 : Inscription
+En tant qu'utilisateur non connecté, je souhaite m'inscrire sur le site.
 
-## US 7 : Paiement en ligne
+Le but de cette US est d'inscrire toutes les données d'un nouvel utilisateur dans la base de données afin qu'il soit reconnu dans la phase de connexion et ainsi lier d'autres informations à cette même personne.
+
+## US 4 : Connexion
+En tant qu'utilisateur non connecté, je souhaite me connecter à mon compte utilisateur sur le site.
+
+L'utilisateur doit s'authentifier avec les informations données à l'inscription afin d'informer et de vérifier que l'utilisateur soit bien lui et d'accéder aux fonctionnalités du site réservés aux utilisateurs connectés.
+
+## US 4 : Choix du magasin participant
+
+## US 5 : Paiement en ligne
 
 En tant qu'utilisateur, je souhaite avoir la possibilité de payer en ligne mon panier via les moyens connus de paiement comme Bancontact, Paypal, Google pay.
 
@@ -91,7 +87,7 @@ Au niveau des tâches technique il y a :
 
 C'est pour cela que nous pouvons diviser cette US en plusieurs US qui permettra d'alleger le travail de cette grosse US :
 
-### US 7.1 : Le paiement
+### US 5.1 : Le paiement
 
 En tant qu'utilisateur, je souhaite avoir la possibilité de payer en ligne via les services de paiement en ligne actuels et courants.
 
@@ -106,7 +102,7 @@ Cette US sera validée lorsque le service de paiement fonctionnera sans bug ou p
 
 ### Maquette provisoire
 ![Maquette paiement](https://github.com/nightcoding-ai/projet-dintegration/blob/745259107fcac75ec5c547d3910079cb3cc4cfe6/Maquette%20Wiki/Screenshot%202021-09-30%20at%2010.45.13%20AM.png)
-### US 7.2 : Le service de mail
+### US 5.2 : Le service de mail
 
 En tant qu'utilisateur, je souhaite recevoir un mail récapitulant le montant de ma commande et le contenu de ma commande à la suite de mon paiement en ligne.
 
@@ -136,11 +132,10 @@ Cette US sera validée lorsque un mail sera envoyé automatiquement et de maniè
 La durée estimée est de 15h ne connaissant pas l'implémentation du service mail
 
 
+## US 6 : Ajout des points clients
 
-## US 8 : Ajout des points clients
 
-
-US 8 : En tant qu'utilisateur je souhaite pouvoir obtenir des points clients
+US 6 : En tant qu'utilisateur je souhaite pouvoir obtenir des points clients
 ### Description
 L'utilisateur qui a finalisé ses achats via bangoo, recevra des points par tranche d'achat
 Scénario 1 : Le paiement est accepté
@@ -148,6 +143,37 @@ Etant donnée le paiement est accepté
 Alors la personne reçoit une notification indiquant le nombre de points reçus sur son compte Bangoo, dépendant de combien a été dépensé
 Scénario 2 : Le paiement est refusé
 Alors la personne est redirigé vers la page du panier, laissant l'opportunité de retenter le paiement.
+
+
+## US 8 : Historique de commande
+
+
+En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les commandes que j'ai passé auparavant.
+
+### Durée : 30h
+
+<u> Description </u>
+L'utilisateur doit être inscrit et connecté afin d'utiliser cette fonctionnalité, nous sommes dans ce cas pour cette US. La partie historique se présentera sous forme de liste avec comme en-tête de chaque commande le numéro des commande. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Il pourra dérouler la liste afin de voir la suite des commandes antérieurs. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
+
+ <u> Critères d'acceptation </u>
+- Les informations doivent être conformes à la commande
+- La colorimétrie décrite doit être respecté
+- L'historique doit s'afficher de façon clair et précise
+
+### US 8.1 : Détail dans l'historique
+En tant qu'utilisateur, je souhaite avoir accès au détail de toutes mes commandes.
+
+Une fois que vous arrivez dans l'onglet historique de commande, vous avez la possibilité d'accéder aux détails de chaque commande. Les informations qui y figureront sont :
+- Le numéro de commande
+- Les produits achetés
+- La date de la commande
+- Le mode de paiement
+- Le total
+
+### US 8.2 : Pas d'historique
+En tant qu'utilisateur, j'aimerai avoir accès à l'historique malgré que je n'ai pas encore fais de commande.
+
+Dans ce là il ne figure pas de liste des commandes, il y a un un affichage où il est écrit 'Aucunes commandes passées'. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
 
 
 ## US 9 : Ajout d'un nouveau produit
@@ -188,38 +214,10 @@ L'objectif de cette US est d'avoir un bouton permettant la recherche d'une image
 ### US 9.5 En tant que commerçant, je souhaites pouvoir envoyer les données des champs du formulaire afin de les enregistrer dans la base de données
 Un bouton sur lequel appuyer est présent sur la page d'ajout d'un produit afin de sélectionner les données des champs et les envoyer au format adéquat de la base de données afin qu'elle les reçoivent correctement.
 
+## US 10 : Déconnexion
+En tant qu'utilisateur connecté, je souhaite me déconnecter de mon compte utilisateur.
 
-
-## US 10 : Historique de commande
-
-
-En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les commandes que j'ai passé auparavant.
-
-### Durée : 30h
-
-<u> Description </u>
-L'utilisateur doit être inscrit et connecté afin d'utiliser cette fonctionnalité, nous sommes dans ce cas pour cette US. La partie historique se présentera sous forme de liste avec comme en-tête de chaque commande le numéro des commande. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Il pourra dérouler la liste afin de voir la suite des commandes antérieurs. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
-
- <u> Critères d'acceptation </u>
-- Les informations doivent être conformes à la commande
-- La colorimétrie décrite doit être respecté
-- L'historique doit s'afficher de façon clair et précise
-
-### US 10.1 : Détail dans l'historique
-En tant qu'utilisateur, je souhaite avoir accès au détail de toutes mes commandes.
-
-Une fois que vous arrivez dans l'onglet historique de commande, vous avez la possibilité d'accéder aux détails de chaque commande. Les informations qui y figureront sont :
-- Le numéro de commande
-- Les produits achetés
-- La date de la commande
-- Le mode de paiement
-- Le total
-
-### US 10.2 : Pas d'historique
-En tant qu'utilisateur, j'aimerai avoir accès à l'historique malgré que je n'ai pas encore fais de commande.
-
-Dans ce là il ne figure pas de liste des commandes, il y a un un affichage où il est écrit 'Aucunes commandes passées'. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
-
+L'utilisateur connecté doit pouvoir se déconnecter du site afin d'empêcher les personnes malveillantes d'entrer en possession d'informations lui concernant. Cette fonctionnalité est aussi utile afin de fermer la session de l'utilisateur.
 
 ## US 11 : Lecteur de codes barres
 
