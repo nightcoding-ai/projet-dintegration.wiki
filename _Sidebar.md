@@ -40,10 +40,10 @@
 **5. [[ Sprints ]]** 
 
 * [Daily Scrum Meeting](https://github.com/nightcoding-ai/projet-dintegration/wiki/Sprints/_edit#daily-scrum-meetings)
-* [Sprint n°1](https://github.com/nightcoding-ai/projet-dintegration/wiki/Sprints/_edit#sprint-n1---23-septembre-au-7-octobre)
-* [Sprint n°2](https://github.com/nightcoding-ai/projet-dintegration/wiki/Sprints/_edit#sprint-n2---7-octobre-au-21-octobre)
-* [Sprint n°3](https://github.com/nightcoding-ai/projet-dintegration/wiki/Sprints/_edit#sprint-n3---21-octobre-au-11-novembre)
-* [Sprint n°4](https://github.com/nightcoding-ai/projet-dintegration/wiki/Sprints/_edit#sprint-n4---11-novembre-au-25-novembre)
+* [Sprint n°1](https://github.com/nightcoding-ai/projet-dintegration/wiki/Sprints#sprint-n1---23-septembre-au-7-octobre)
+* [Sprint n°2](https://github.com/nightcoding-ai/projet-dintegration/wiki/Sprints#sprint-n2---7-octobre-au-21-octobre)
+* [Sprint n°3](https://github.com/nightcoding-ai/projet-dintegration/wiki/Sprints#sprint-n3---21-octobre-au-11-novembre)
+* [Sprint n°4](https://github.com/nightcoding-ai/projet-dintegration/wiki/Sprints#sprint-n4---11-novembre-au-25-novembre)
 
 ***
 **6. [[Technologies]]**
