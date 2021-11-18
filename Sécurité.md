@@ -1,7 +1,7 @@
 # Sécurité de salement de mot de passe
 Le hashage de mot de passe est une pratique utilisée dans chacun des projets afin de rendre le mot de passe crypté. C'est un algorithme complexe qui modifie la valeur afin que la donnée sensible n'apparaisse pas dans la base de données de manière brut.
 
-Nous utiliserons un algorithme du nom de "<a href="https://openbase.com/js/argon2/documentation">argon-2</a>" qui nous est conseillé par le site openbase*. Parmi la liste présente, celui-ci était le mieux coté grâce à sa bonne documentation, sa simplicité de mise en place et son efficacité. Cet algorithme présente des mise à jour fréquentes (9 par an en moyenne). Il est récent (2015) et cela permet une fiabilité grâce au peu d'années d'existence qu'il présente. Il est loin d'égaler le nombre d'utilisation de Bcrypt et de part cette raison ça ne le rend pas la première cible des hacker.
+Nous utiliserons un algorithme du nom de "<a href="https://openbase.com/js/argon2/documentation">argon-2</a>" qui nous est conseillé par le site openbase*. Parmi la liste présente, celui-ci était le mieux coté grâce à sa bonne documentation, sa simplicité de mise en place et son efficacité. Cet algorithme présente des mise à jour fréquentes (9 par an en moyenne). Il est récent (2015) et cela permet une fiabilité grâce aux peu d'années d'existence qu'il présente. Il est loin d'égaler le nombre d'utilisation de Bcrypt et de part cette raison ça ne le rend pas la première cible des hacker, donc plus sûr.
 
 <br>*: Site internet permettant de retrouver un ensemble de "package" différents et utile dans différents contextes. Il est utile dans la recherche de package spécifique répondant à un besoin demandé.
 
@@ -9,7 +9,7 @@ Voici un comparatif avec d'autres algorithme de hashage :
 
 | Nom | Avantages | Désavantages |
 |-----|-----------|--------------|
-| Bcrypt | Il est réputé depuis longtemps. Il est utilisé dans de nombreux languages. Il est revu régulièrement. Il permet un ralentissement de la recherche du mot de passe réalisé par un hacker. (<a href="https://openbase.com/js/bcrypt">1</a>) | Il existe depuis 1999 donc les possibilités de contrer le hashage est probablement plus fréquent qu'un algorithme récent. Le fait qu'il soit fort utilisé offre une plus grande chance de devenir la cible d'une attaque étant donné qu'il vaut mieux éviter les éléments les plus utilisés. Sa dernière mise à jour commence à dater (8 mois). |
+| Bcrypt | Il est réputé depuis longtemps. Il est utilisé dans de nombreux languages. Il est revu régulièrement. Il permet un ralentissement de la recherche du mot de passe réalisé par un hacker. (<a href="https://openbase.com/js/bcrypt">1</a>) | Il existe depuis 1999 donc les possibilités de contrer le hashage est probablement plus fréquent qu'un algorithme récent. Le fait qu'il soit fort utilisé offre une plus grande chance de devenir la cible d'une attaque étant donné qu'il vaut mieux éviter les éléments les plus utilisés. Sa dernière mise à jour commence à dater (8 mois). Son système possède beaucoup de redondance dans le salement ce qui permet une grande facilité de retrouver les informations cachée via ce système. |
 | MD5 | Une bonne documentation. Malgré le fait qu'il soit dépassé, il est encore très utilisé. | Il existe depuis 1991 et est dépassé depuis 2004. Il est plus considéré comme "_impropre à toute utilisation en cryptographie ou en sécurité_" (<a href="https://fr.wikipedia.org/wiki/MD5">2</a>). Il possède très peu de version (une par an). |
 | Object-hash | Il est très populaire et supporte sha1 (par défaut), MD5, passthrough. Il possède de nombreuses mise à jour et une documentation complète (<a href="https://openbase.com/js/object-hash">3</a>) | Sa forte utilisation fait de lui une plus grande cible. |
 
@@ -27,7 +27,9 @@ La base de données est le stockage des données relatives à notre plateforme e
 
 - Nous utilisons <a href="https://mongoosejs.com/">mongoose</a> qui est un ODM (Object Document Mapper) et permet donc le traitement de requête (de document) à la base de données. "_Vous utiliseriez un ODM pour effectuer la traduction entre vos objets en code et la représentation des données par le document_" (<a href="https://www.it-swarm-fr.com/fr/database/quelle-est-la-difference-entre-un-orm-et-un-odm/1069467906/">4</a>). Cet ODM possède une grande quantité de version et donc de révisions. Il possède une forte note et est très fréquent dans l'utilisation d'un MERN (MongoDB Express React NodeJS). Sa documentation est riche et facile d'utilisation.
 
-- Pour sécuriser la DB, nous devons limiter l'accès afin de réduire les risques d'utilisation de personne malveillantes. Nous utilisons donc un personne unique ayant les droits de lecture et d'écriture dans la base de données. 
+- Pour sécuriser la DB, nous devons limiter l'accès afin de réduire les risques d'utilisation de personne malveillantes. Nous utilisons donc une personne unique ayant les droits de lecture et d'écriture dans la base de données. 
+
+- Notre base de données est une "NoSQL" c'est-à-dire qu'elle ne possède pas de requête SQL dû à la forme qu'a notre DB. Ce ne sont pas des tables que nous possédons mais des documents (JSON). Cela nous permet d'empêcher les injections SQL dans notre DB et donc la modification des données.
 
 
 # Sécurité HTTP
