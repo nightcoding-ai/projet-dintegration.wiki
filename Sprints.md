@@ -205,8 +205,43 @@ Lundi 15 novembre et lundi 22 novembre, réunion de 25 minutes. Il est difficile
 
 
 
+
 ## Sprint Retrospective 
-> Responsable : 
+> Responsable : Martou Nicolas
+
+
+<summary>  <u>Déroulement du sprint</u>  </summary>
+
+Nous pensons en majorité que le Sprint N°3 s'est bien déroulé, rien ne change avec les autres sprints, l’écoute et le travail sont toujours présent dans le groupe. La productivité, l’efficacité et la communication sont aussi des clés importantes de notre groupe.
+
+![Form equipe sprint 4](https://github.com/nightcoding-ai/projet-dintegration/blob/50cc0e8324c38b6b179fb55daf8e13add45d4653/Maquette%20Wiki/Screenshot%202021-11-25%20at%208.16.05%20AM.png)
+
+Dans les points à changer pour les futurs sprint se trouvent : 
+
+- Meilleur gestion du temps
+- Une meilleure répartition des branches sur le git, donc mieux délimiter nos périmètres de travail.
+
+
+
+
+<summary>  <u>Le groupe et les résultats </u>  </summary>
+
+Nous pensons, tout le groupe, que les résultats obtenus étaient bons. Nous avons été satisfait de ce que nous avons réalisé. 
+
+En ce qui concerne l'équipe et la relation dans l'équipe, voici un schéma avec légende de ce que nous en pensons : 
+![Graphique sprint n°4 equipe](https://github.com/nightcoding-ai/projet-dintegration/blob/50cc0e8324c38b6b179fb55daf8e13add45d4653/Maquette%20Wiki/Screenshot%202021-11-25%20at%208.20.51%20AM.png)
+
+
+A propos des méthodes de travail, nous n'avons pas grand chose à dire. Tout fonctionne comme il faut. 
+
+Et enfin, au sujet de la productivité, voici les points qui pourraient aider à l'amélioration de celle-ci : 
+
+- Ne pas avoir d’autres projets en plus
+- Travailler ensemble en bibli
+- Se donner des objectifs en temps et en taille
+
+Voici ce qui cloture le sprint retrospective du sprint 4 de notre projet d'intégration.
+
 
 ***
 # Daily Scrum meetings
