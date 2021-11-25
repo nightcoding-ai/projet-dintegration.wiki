@@ -29,7 +29,10 @@ La base de données est le stockage des données relatives à notre plateforme e
 
 - Pour sécuriser la DB, nous devons limiter l'accès afin de réduire les risques d'utilisation de personne malveillantes. Nous utilisons donc une personne unique ayant les droits de lecture et d'écriture dans la base de données. 
 
-- Notre base de données est une "NoSQL" c'est-à-dire qu'elle ne possède pas de requête SQL dû à la forme qu'a notre DB. Ce ne sont pas des tables que nous possédons mais des documents (JSON). Cela nous permet d'empêcher les injections SQL dans notre DB et donc la modification des données.
+- Il existe des injections en NoSQL mais des solutions existent pour éviter cela :
+  - Utiliser des méthodes de l'API n'utilisant pas le principe des requêtes dynamiques.
+  - Activer l'authentification MongoDB et gérer de manière stricte les rôles utilisateurs sur les documents
+  - Désactiver l'API REST (par défaut) afin de privilégier l'accès via un client BSON (Binary JSON)
 
 
 # Sécurité HTTP
