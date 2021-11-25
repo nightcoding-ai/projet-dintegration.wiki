@@ -159,10 +159,16 @@ Voici ce qui cloture le sprint retrospective du premier sprint de notre projet d
 
 ***
 
-# Sprint n°3 - 21 octobre au 11 novembre 
+# Sprint n°3 - 21 octobre au 9 novembre 
 
-> Démo faites les 9 novembre car le 11 tombait le jeudi
+## Sprint Planning Meeting :
+> Responsable : Brogniet Geoffrey
 
+Le Sprint planning meeting s'est passé le mardi 21 octobre après notre présentation du sprint n°2.
+
+Lors de ce moment, nous avons définis les objectifs pour le sprint n°3. Ceux-ci étaient : 
+- la finalité de la connexion afin de donner la possibilité à tout le monde de terminer les US liés aux comptes (utilisateurs, commerçant)
+- d'avancer et terminer les US lié au produit (panier, liste, ajout et liste de produit du commerçant).
 
 
 ## Sprint Planning Meeting :
@@ -187,7 +193,34 @@ Lundi 15 novembre et lundi 22 novembre, réunion de 25 minutes. Il est difficile
 
 
 ## Sprint Retrospective 
-> Responsable : 
+Responsable : Fauconnier Christopher
+
+
+<summary>  <u>Déroulement du sprint</u>  </summary>
+
+Nous pensons en majorité que le Sprint N°3 s'est bien déroulé. Pas de grand changement par rapport au sprint précédent. 
+
+
+Dans les points à changer pour les futurs sprint se trouvent : 
+
+- La gestion du temps par rapport à nos US
+
+
+
+
+<summary>  <u>Le groupe et les résultats </u>  </summary>
+
+Nous pensons, tout le groupe, que les résultats obtenus étaient bons. Nous avons été satisfait de ce que nous avons réalisé et de ce que nous continuons a réaliser maintenant. 
+
+
+A propos des méthodes de travail, nous n'avons pas grand chose à dire. Tout se passe comme le sprint précédent. 
+
+Et enfin, au sujet de la productivité, voici les points qui pourraient aider à l'amélioration de celle-ci : 
+
+- P2P
+
+
+Voici ce qui cloture le sprint retrospective du sprint 3 de notre projet d'intégration.
 
 
 ***
@@ -196,6 +229,8 @@ Lundi 15 novembre et lundi 22 novembre, réunion de 25 minutes. Il est difficile
 
 ## Sprint Planning Meeting :
 > Responsable : 
+> Démo faites les 9 novembre car le 11 tombait le jeudi
+
 
 ## Daily Scrum Meeting 
 > Responsable : Simon Périquet
@@ -212,7 +247,7 @@ Lundi 15 novembre et lundi 22 novembre, réunion de 25 minutes. Il est difficile
 
 <summary>  <u>Déroulement du sprint</u>  </summary>
 
-Nous pensons en majorité que le Sprint N°3 s'est bien déroulé, rien ne change avec les autres sprints, l’écoute et le travail sont toujours présent dans le groupe. La productivité, l’efficacité et la communication sont aussi des clés importantes de notre groupe.
+Nous pensons en majorité que le Sprint N°4 s'est bien déroulé, rien ne change avec les autres sprints, l’écoute et le travail sont toujours présent dans le groupe. La productivité, l’efficacité et la communication sont aussi des clés importantes de notre groupe.
 
 ![Form equipe sprint 4](https://github.com/nightcoding-ai/projet-dintegration/blob/50cc0e8324c38b6b179fb55daf8e13add45d4653/Maquette%20Wiki/Screenshot%202021-11-25%20at%208.16.05%20AM.png)
 
