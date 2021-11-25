@@ -89,3 +89,6 @@
 # Autre
 - [ODD](https://www.un.org/sustainabledevelopment/fr/objectifs-de-developpement-durable/)
 > ODD de l'ONU, consulté le 17/11/2021
+
+- [Injection NoSQL](https://www.advens.fr/fr/ressources/blog/nosql-no-security)
+> Article ayant comme propos la sécurité dans les injections NoSQL, consulté le 25/11/2021
