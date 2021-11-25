@@ -171,6 +171,16 @@ Voici ce qui cloture le sprint retrospective du premier sprint de notre projet d
 ## Daily Scrum Meeting 
 > Responsable : Simon Périquet
 
+<summary> <u>Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors ?</u> </summary>
+
+Nous avons continué à utiliser Discord comme outil de communication, pour nous 5.
+
+
+<summary> <u>Avez-vous eu l'occasion d'organiser parfois des Daily Scrum Meetings ? Alternatives ?</u> </summary>
+
+Lundi 15 novembre et lundi 22 novembre, réunion de 25 minutes. Il est difficile de trouver un créneau chaque jour pour se voir. Alors nous organisons un rendez-vous toutes les semaines et 2 si possible.
+
+
 ## Sprint Review 
 > Responsable : 
 
