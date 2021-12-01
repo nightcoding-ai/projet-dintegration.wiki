@@ -92,3 +92,12 @@
 
 - [Injection NoSQL](https://www.advens.fr/fr/ressources/blog/nosql-no-security)
 > Article ayant comme propos la sécurité dans les injections NoSQL, consulté le 25/11/2021
+
+- [Snyk](https://snyk.io/)
+> Site du programme Snyk permettant la recherche de vulnérabilités dans GitHub, consulté le 01/12/2021
+
+- [Geekflare](https://geekflare.com/fr/how-to-secure-nodejs/)
+> Article reprenant les possibilités de sécurité d'un site en NodeJS, consulté le 01/12/2021
+
+- [Netparker](https://www.netsparker.com/blog/web-security/what-is-nosql-injection/)
+> Article qui parle des injections NoSQL, consulté le 01/12/2021
