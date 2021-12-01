@@ -29,12 +29,17 @@ La base de données est le stockage des données relatives à notre plateforme e
 
 - Pour sécuriser la DB, nous devons limiter l'accès afin de réduire les risques d'utilisation de personne malveillantes. Nous utilisons donc une personne unique ayant les droits de lecture et d'écriture dans la base de données. 
 
-- Il existe des injections en NoSQL mais des solutions existent pour éviter cela :
+- Il existe des injections en NoSQL et aussi exécuter du code mais des solutions existent pour éviter cela :
   - Utiliser des méthodes de l'API n'utilisant pas le principe des requêtes dynamiques.
   - Activer l'authentification MongoDB et gérer de manière stricte les rôles utilisateurs sur les documents
-  - Désactiver l'API REST (par défaut) afin de privilégier l'accès via un client BSON (Binary JSON)
+  - Désactiver l'API REST (par défaut) afin de privilégier l'accès via un client BSON (Binary JSON) (<a href="https://www.advens.fr/fr/ressources/blog/nosql-no-security">5</a>)
+  - Vérifier les entrées utilisateurs (<a href="https://www.netsparker.com/blog/web-security/what-is-nosql-injection/">6</a>)
 
 
 # Sécurité HTTP
 
 Pour sécuriser l'utilisation de la surface web nous utiliserons en production un certificat HTTPS afin de limiter les risques et limiter les attaques de l'homme du milieu (fait de se placer entre le client et le serveur afin de récupérer les données du client).
+
+# Sécurité backend
+
+Afin de trouver les vulnérabilités et de les résoudre, nous allons utiliser <a href="https://snyk.io/">Snyk</a> qui s'intègre directement à GitHub. C'est un outil efficace et facile d'utilisation qui devient de plus en plus populaire aujourd'hui. C'est un programme open source et utilisé par beaucoup de développeurs. Il est utilisé notamment par Google.
