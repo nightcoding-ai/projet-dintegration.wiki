@@ -43,3 +43,7 @@ Pour sécuriser l'utilisation de la surface web nous utiliserons en production u
 # Sécurité backend
 
 Afin de trouver les vulnérabilités et de les résoudre, nous allons utiliser <a href="https://snyk.io/">Snyk</a> qui s'intègre directement à GitHub. C'est un outil efficace et facile d'utilisation qui devient de plus en plus populaire aujourd'hui. C'est un programme open source et utilisé par beaucoup de développeurs. Il est utilisé notamment par Google.
+
+# Temps de session
+
+Le temps d'expiration d'une session inactive est un petit point dans la sécurité d'un site mais important tout de même. Nous avons un site n'ayant peu d'informations sensibles donc pour faciliter l'utilisation de notre site par les clients et les commerçant, nous accordons un temps d'expiration après inactivité d'une journée.
