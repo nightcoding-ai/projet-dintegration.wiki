@@ -46,4 +46,4 @@ Afin de trouver les vulnérabilités et de les résoudre, nous allons utiliser <
 
 # Temps de session
 
-Le temps d'expiration d'une session inactive est un petit point dans la sécurité d'un site mais important tout de même. Nous avons un site n'ayant peu d'informations sensibles donc pour faciliter l'utilisation de notre site par les clients et les commerçant, nous accordons un temps d'expiration après inactivité d'une journée.
+Le temps d'expiration d'une session inactive est un petit point dans la sécurité d'un site mais important tout de même. Nous avons un site n'ayant peu d'informations sensibles donc pour faciliter l'utilisation de notre site par les clients et les commerçant, nous accordons un temps d'expiration après inactivité d'une journée pour la partie web. Pour l'application mobile, le temps d'expiration est de 30 jours car dans le cas d'une application, l'utilisateur ne dois pas se reconnecter tous les jours sinon il sera vite découragé de son utilisation.
