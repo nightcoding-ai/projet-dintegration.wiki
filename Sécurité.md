@@ -38,7 +38,7 @@ La base de données est le stockage des données relatives à notre plateforme e
 
 # Sécurité HTTP
 
-Pour sécuriser l'utilisation de la surface web nous utiliserons en production un certificat HTTPS afin de limiter les risques et limiter les attaques de l'homme du milieu (fait de se placer entre le client et le serveur afin de récupérer les données du client).
+Pour sécuriser l'utilisation de la surface web nous utiliserons en production un certificat HTTPS afin de limiter les risques et limiter les attaques de l'homme du milieu (fait de se placer entre le client et le serveur afin de récupérer les données du client). Afin de s'assurer l'utilisation d'HTTPS, nous forçons les requêtes à se faire en HTTPS via notre Backend et ce malgré une requête HTTP.
 
 # Sécurité backend
 
