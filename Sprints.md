@@ -171,9 +171,6 @@ Lors de ce moment, nous avons définis les objectifs pour le sprint n°3. Ceux-c
 - d'avancer et terminer les US lié au produit (panier, liste, ajout et liste de produit du commerçant).
 
 
-## Sprint Planning Meeting :
-> Responsable : 
-
 ## Daily Scrum Meeting 
 > Responsable : Simon Périquet
 
@@ -225,11 +222,11 @@ Voici ce qui cloture le sprint retrospective du sprint 3 de notre projet d'inté
 
 ***
 # Sprint n°4 - 11 novembre au 25 novembre
-
+> Démo faites les 9 novembre car le 11 tombait le jeudi
 
 ## Sprint Planning Meeting :
 > Responsable : Simon Kinet
-> Démo faites les 9 novembre car le 11 tombait le jeudi
+
 
 
 ## Daily Scrum Meeting 
