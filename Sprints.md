@@ -278,7 +278,13 @@ Et enfin, au sujet de la productivité, voici les points qui pourraient aider à
 Voici ce qui cloture le sprint retrospective du sprint 4 de notre projet d'intégration.
 
 
+
 ***
+
+# Sprint n°1 - 23 septembre au 7 octobre
+
+***
+
 # Daily Scrum meetings
 
 
