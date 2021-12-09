@@ -30,4 +30,9 @@ Une réunion se fait soit chaque mercredi ou chaque samedi durant une quinzaine 
 - Temps qui reste pour les produits 
 > Par soucis de facilité pour le client, il souhaite qu'une fois le code barre scanné il puisse prendre une photo et choisir combien de temps le produit va rester
 
+## Réunion du 8 décembre 2021
+- Bon avancement en général. 
+- Reste à faire le barcode et le paiement, ce qui est très important pour le paiement. 
+- Mettre un onglet boutique dans la barre de navigation. 
+
 
