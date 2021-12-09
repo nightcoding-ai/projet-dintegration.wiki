@@ -228,7 +228,7 @@ Voici ce qui cloture le sprint retrospective du sprint 3 de notre projet d'inté
 
 
 ## Sprint Planning Meeting :
-> Responsable : 
+> Responsable : Simon Kinet
 > Démo faites les 9 novembre car le 11 tombait le jeudi
 
 
