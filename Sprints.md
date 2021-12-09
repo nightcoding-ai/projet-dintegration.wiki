@@ -281,7 +281,8 @@ Voici ce qui cloture le sprint retrospective du sprint 4 de notre projet d'inté
 
 ***
 
-# Sprint n°1 - 23 septembre au 7 octobre
+# Sprint final
+
 
 ***
 
