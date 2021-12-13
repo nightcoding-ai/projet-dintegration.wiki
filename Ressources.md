@@ -39,8 +39,18 @@
 
 > site : jasonwatmore.com
 
+- [Mail via React](https://medium.com/@binhchung48/create-a-contact-form-with-nodemailer-react-js-and-express-js-7757d41e2448)
+> Tutoriel permettant l'implémentation d'envoie de mail via React, consulté le 13/12/2021
+
+> site : medium.com
+
 # Backend
 - [Salement de mot de passe](https://openbase.com/js/argon2)
+> Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
+
+> Site : openbase.com
+
+- [Envoie de mail avec React]()
 > Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
 
 > Site : openbase.com
