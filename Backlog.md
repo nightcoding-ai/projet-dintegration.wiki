@@ -174,11 +174,14 @@ Une fois que vous arrivez dans l'onglet historique de commande, vous avez la pos
 - Le mode de paiement
 - Le total
 
+![Maquette historique des commandes](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/US8/Détail.png)
+
 ### US 8.2 : Pas d'historique
 En tant qu'utilisateur, j'aimerai avoir accès à l'historique malgré que je n'ai pas encore fait de commande.
 
 Dans ce cas là il ne figure pas de liste des commandes, il y a un un affichage où il est écrit 'Aucunes commandes passées'. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
 
+![Maquette historique des commandes](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/US8/Pas%20d'historique.png)
 
 ## US 9 : Ajout d'un nouveau produit
 
