@@ -162,6 +162,8 @@ L'utilisateur doit être inscrit et connecté afin d'utiliser cette fonctionnali
 - La colorimétrie décrite doit être respecté
 - L'historique doit s'afficher de façon clair et précise
 
+![Maquette historique des commandes](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/US8/Historique.png)
+
 ### US 8.1 : Détail dans l'historique
 En tant qu'utilisateur, je souhaite avoir accès au détail de toutes mes commandes.
 
