@@ -243,10 +243,14 @@ Comme alternative, nous nous sommes rejoins sur Teams avant le contact avec le c
 
 
 ## Sprint Review 
-> Responsable : 
+> Responsable : Christopher Fauconnier  
 
+Le groupe est satisfait de l'état d'avancement des US, un peu de retard avec la partie application mobile et la US2 : panier. Les premiers tests unitaires sont fonctionnels et permettent d'avoir un retour pertinent par rapport aux push/merge dans GitHub.  
+Certaines US personnelles sont bien entamées, d'autres doivent encore être implémentées.  
 
-
+<summary> Administration </summary>
+Les horaires de réunion ont été respectées, chaque membre est sérieux et aidant.  
+Certains problèmes de merge se sont produits, mais tous sont désormais réglés.
 
 ## Sprint Retrospective 
 > Responsable : Martou Nicolas
