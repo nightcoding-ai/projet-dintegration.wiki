@@ -157,7 +157,7 @@ En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les co
 ### Description
 L'utilisateur doit être inscrit et connecté afin d'utiliser cette fonctionnalité, nous sommes dans ce cas pour cette US. La partie historique se présentera sous forme de liste avec comme en-tête de chaque commande le numéro des commande. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Il pourra dérouler la liste afin de voir la suite des commandes antérieurs. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
 
- <u> Critères d'acceptation </u>
+### Critères d'acceptation
 - Les informations doivent être conformes à la commande
 - La colorimétrie décrite doit être respecté
 - L'historique doit s'afficher de façon clair et précise
