@@ -47,3 +47,19 @@ Afin de trouver les vulnérabilités et de les résoudre, nous allons utiliser <
 # Temps de session
 
 Le temps d'expiration d'une session inactive est un petit point dans la sécurité d'un site mais important tout de même. Nous avons un site n'ayant peu d'informations sensibles donc pour faciliter l'utilisation de notre site par les clients et les commerçant, nous accordons un temps d'expiration après inactivité d'une journée pour la partie web. Pour l'application mobile, le temps d'expiration est de 30 jours car dans le cas d'une application, l'utilisateur ne dois pas se reconnecter tous les jours sinon il sera vite découragé de son utilisation.
+
+# Chiffrement des communications
+
+Le chiffrement de nos communications via SSL se fait grâce à Heroku qui prend en charge dans notre contrat ce dispositif afin de limiter la visibilité des échanges avec le client et/ou notre base de données.
+
+# GDPR
+
+Afin de mettre en place la lecture et l'adhésion de nos clients et partenaires, nous gérons cette étape lors de l'inscription. Si quelqu'un refuse d'accepter ce que dis nos règles, il ne pourra simplement pas s'inscrire et donc utiliser nos fonctionnalités avancées. Toutes informations supplémentaires concernant le GDPR se trouve au lien <a href="https://github.com/nightcoding-ai/projet-dintegration/wiki/GDPR">suivant</a>.
+
+# Redondance
+
+# Politiques
+
+# Isolation des services et réseaux
+
+Les services
