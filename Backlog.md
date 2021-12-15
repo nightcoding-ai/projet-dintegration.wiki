@@ -152,9 +152,9 @@ Un onglet boutique sera disponible et permettra d'échanger ses points contre un
 
 En tant qu'utilisateur, je souhaite avoir accès mon historique de toutes les commandes que j'ai passé auparavant.
 
-### Durée : 30h
+### Durée : 10h
 
-<u> Description </u>
+### Description
 L'utilisateur doit être inscrit et connecté afin d'utiliser cette fonctionnalité, nous sommes dans ce cas pour cette US. La partie historique se présentera sous forme de liste avec comme en-tête de chaque commande le numéro des commande. L'utilisateur aura la possibilité de cliquer sur le bouton 'Détail' afin d'avoir accès aux informations complètes de la commande. Il pourra dérouler la liste afin de voir la suite des commandes antérieurs. L'utilisateur aura accès à un bouton retour pour revenir à l'accueil.
 
  <u> Critères d'acceptation </u>
