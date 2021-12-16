@@ -185,7 +185,7 @@ Lundi 15 novembre et lundi 22 novembre, réunion de 25 minutes. Il est difficile
 
 
 ## Sprint Review 
-> Responsable : Simon Kinet
+> Responsable : Simon Kinet  
 Le sprint s'est correctement déroulé, il n'y a pas eu de grandes avancées de les US stories. Toutes les US avancent petit à petit mais elles ne sont pas complétées à 100%.
 
 
@@ -227,7 +227,8 @@ Voici ce qui cloture le sprint retrospective du sprint 3 de notre projet d'inté
 
 ## Sprint Planning Meeting :
 > Responsable : Simon Kinet
-
+Le Sprint planning meeting s'est passé le 9 novembre après notre présentation du sprint 3.
+Nous avons dans l'objectif de faire les premiers tests  unitaires. Il faut se pencher sur l'état de connexion qui est essentiel au sein du site. La US2 panier est également un point à finir. Il faut évidemment avancer dans toutes les US et les finir entièrement.
 
 
 ## Daily Scrum Meeting 
