@@ -140,7 +140,7 @@ L'utilisateur qui a finalisé ses achats via bangoo, recevra des points par tran
 ## Scénario 1 : Le paiement est accepté
 Alors la personne reçoit une notification indiquant le nombre de points reçus sur son compte Bangoo, dépendant de combien a été dépensé
 ## Scénario 2 : Le paiement est refusé
-Alors la personne est redirigé vers la page du panier, laissant l'opportunité de retenter le paiement.
+Alors la personne est redirigée vers la page du panier, laissant l'opportunité de retenter le paiement ou de modifier son achat.
 
 
 ## US 7 : Boutique des points clients
