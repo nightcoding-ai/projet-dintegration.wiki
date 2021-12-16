@@ -226,7 +226,7 @@ Voici ce qui cloture le sprint retrospective du sprint 3 de notre projet d'inté
 > Démo faites les 9 novembre car le 11 tombait le jeudi
 
 ## Sprint Planning Meeting :
-> Responsable : Simon Kinet
+> Responsable : Simon Kinet  
 Le Sprint planning meeting s'est passé le 9 novembre après notre présentation du sprint 3.
 Nous avons dans l'objectif de faire les premiers tests  unitaires. Il faut se pencher sur l'état de connexion qui est essentiel au sein du site. La US2 panier est également un point à finir. Il faut évidemment avancer dans toutes les US et les finir entièrement.
 
