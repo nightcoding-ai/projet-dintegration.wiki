@@ -185,7 +185,8 @@ Lundi 15 novembre et lundi 22 novembre, réunion de 25 minutes. Il est difficile
 
 
 ## Sprint Review 
-> Responsable : 
+> Responsable : Simon Kinet
+Le sprint s'est correctement déroulé, il n'y a pas eu de grandes avancées de les US stories. Toutes les US avancent petit à petit mais elles ne sont pas complétées à 100%.
 
 
 
