@@ -133,11 +133,13 @@ La durée estimée est de 15h ne connaissant pas l'implémentation du service ma
 
 
 US 6 : En tant qu'utilisateur je souhaite pouvoir obtenir des points clients
+
 ### Description
 L'utilisateur qui a finalisé ses achats via bangoo, recevra des points par tranche d'achat
-Scénario 1 : Le paiement est accepté
+
+## Scénario 1 : Le paiement est accepté
 Alors la personne reçoit une notification indiquant le nombre de points reçus sur son compte Bangoo, dépendant de combien a été dépensé
-Scénario 2 : Le paiement est refusé
+## Scénario 2 : Le paiement est refusé
 Alors la personne est redirigé vers la page du panier, laissant l'opportunité de retenter le paiement.
 
 
