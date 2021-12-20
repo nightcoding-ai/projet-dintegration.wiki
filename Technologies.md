@@ -63,9 +63,13 @@ Malheureusement MongoDB connait quelques défauts, inconvénients qui feraient f
 
 ## Les autres systèmes de base de données
 
-|         | Différences                                                                                            | Avantages                                                                                                                                                                                                                                                                | Inconvénients                                                                                                                                                                     |
-|---------|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|  |
+| Nom | Différences | Avantages | Inconvénients |
+|-|-|-|-|
+| Cassandra |  |  |  |
+| CouchDB |  |  |  |
+| Redis |  |  |  |
+| HBase |  |  |  |
+<a href="https://waytolearnx.com/2019/10/comparatif-des-bases-de-donnees-nosql.html">Source</a>
 
 ***
 ![Logo Express](https://expressjs.com/images/express-facebook-share.png)
