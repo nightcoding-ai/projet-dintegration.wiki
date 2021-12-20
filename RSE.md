@@ -28,3 +28,16 @@ Notre produit intègre différentes solutions pour les personnes ayant certaines
 - Nous n'avons pas mis en place de limite de temps pour les interactions avec le site.
 - Le site est en français et déterminé comme langue française donc peut être correctement traduit ou lu.
 - Nous n'utilisons pas de "Capcha". 
+
+## Economie circulaire
+
+"_L'économie circulaire est un système économique et industriel visant à maintenir les produits, leurs composants et les matériaux en circulation le plus longtemps possible à l'intérieur du système, tout en veillant à garantir la qualité de leur utilisation._" (<a href="https://www.belgium.be/fr/economie/developpement_durable/economie_durable/economie_circulaire#:~:text=L'%C3%A9conomie%20circulaire%20est%20un,la%20qualit%C3%A9%20de%20leur%20utilisation.">1</a>).
+
+Dans notre cas, notre application se situe dans l'envie de prolonger la vie d'un produit. Ceux-ci ont une date de péremption mais ne sont pas forcément utilisés. S'ils sont pris dans un pack de chez "Too good to go", il risque de finir à la poubelle à cause de la non-connaissance des éléments du packs et donc retourner dans la case gaspillage.
+
+## RSE
+
+Le gaspillage n'est pas un fait venant uniquement des grandes surfaces. Il provient de l'homme à la base. Donc nous offrons un outil permettant de limiter plus encore le gaspillage que limite "Too good to go". C'est un travail qui peut se réaliser que si les deux partis se mettent à mettre en place ce qu'il faut pour éviter la mise à la poubelle de produit encore consommable. Nous donnons la plateformes permettant aux utilisateurs de sélectionner les produits dont ils ont besoin, mais c'est à eux de se limiter à prendre uniquement ce dont ils vont avoir besoin pour leur repas et non plus.
+
+## Green-IT
+
