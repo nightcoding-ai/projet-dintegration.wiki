@@ -294,14 +294,21 @@ Voici ce qui cloture le sprint retrospective du sprint 4 de notre projet d'inté
 
 ***
 
-# Sprint final
+# Sprint n°5 - 25 novembre au 9 décembre
 
+## Sprint Planning Meeting :
+> Responsable : Nicolas Martou
 
-***
+Le début du sprint n°5 nous a permis à nouveau de fixer nos buts pour cette période. Nous avons décidé de nous concentrer sur la fin des US en lien avec les contacts, la fin du panier, la fin des utilisateurs, la réalisation de test et le début du payement en ligne.
 
-# Daily Scrum meetings
+# Daily Scrum meetings : 
+> Responsable : 
 
+## Sprint Review :
+> Responsable : 
 
+## Sprint Retrospective : 
+> Responsable : 
 
 ## Horaire
 
