@@ -131,16 +131,52 @@ La durée estimée est de 15h ne connaissant pas l'implémentation du service ma
 
 ## US 6 : Ajout des points clients
 
+En tant qu'utilisateur, je souhaite que lors de la fin d'un paiement d'une commande, recevoir un quantité de points afin de les utiliser dans la boutique de Bangoo.
 
-US 6 : En tant qu'utilisateur je souhaite pouvoir obtenir des points clients
+### Terminée lorsque : 
 
-### Description
-L'utilisateur qui a finalisé ses achats via bangoo, recevra des points par tranche d'achat
+Les points sont ajoutés au compte de l'utilisateur lorsque le paiement de sa commande a été fait et que la commande est terminée, que le nombre de de points est calculés suivant cette règle : Prix total / 100 * 6 = Nombre de points à attribuer.
 
-## Scénario 1 : Le paiement est accepté
-Alors la personne reçoit une notification indiquant le nombre de points reçus sur son compte Bangoo, dépendant de combien a été dépensé
-## Scénario 2 : Le paiement est refusé
-Alors la personne est redirigée vers la page du panier, laissant l'opportunité de retenter le paiement ou de modifier son achat.
+### Tâches : 
+
+Backend :
+ 
+-Création du modèle pour les différents offres.
+-Création des méthodes sur les OFFRES (Create, Delete, Put, Read).
+-Création des routes pour utiliser les méthodes.
+
+Frontend : 
+
+-Affichage du nombre de Points lors de la commande.
+-Notification pour afficher le nombre de points ajoutés au compte.
+-Ajout des points sur le compte de l'utilisateur.
+
+### Durée : 
+
+-Implémentation : 10 heures
+-Testing : 2 heures
+
+Critères d'acceptation / de validation : 
+
+Backend : 
+
+-Les routes marchent correctement.
+-les méthodes demandant un rôle spécifique, respecte cette distinction.
+-Les tests ont été faits.
+-les points ne peuvent pas être ajoutés si le paiement est refusé.
+
+
+Frontend : 
+-La notification est affichée correctement.
+-Les points sont calculés en respectant la règle et sont affichés à la fin de la commande et de nouveau avec la notification.
+-Les points sont affichés sur la page de la boutique.
+
+### Maquettes 
+
+
+
+
+
 
 
 ## US 7 : Boutique des points clients
