@@ -162,7 +162,7 @@ Frontend :
 -Testing : 2 heures
 
 
-Critères d'acceptation / de validation : 
+### Critères d'acceptation / de validation : 
 
 Backend : 
 
@@ -176,6 +176,7 @@ Backend :
 
 
 Frontend : 
+
 -La notification est affichée correctement.
 
 -Les points sont calculés en respectant la règle et sont affichés à la fin de la commande et de nouveau avec la notification.
@@ -184,9 +185,9 @@ Frontend :
 
 ### Maquettes 
 
-
-
-
+![Maquette boutique affichage des points](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/bangoo_boutique_points.png)
+![Maquette calcul des points](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/bangoo_panier_points.png)
+![Maquette notifications](hthttps://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/bangoo_panier_notification.png)
 
 
 
