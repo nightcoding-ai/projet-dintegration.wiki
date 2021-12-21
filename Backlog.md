@@ -142,33 +142,44 @@ Les points sont ajoutés au compte de l'utilisateur lorsque le paiement de sa co
 Backend :
  
 -Création du modèle pour les différents offres.
+
 -Création des méthodes sur les OFFRES (Create, Delete, Put, Read).
+
 -Création des routes pour utiliser les méthodes.
 
 Frontend : 
 
 -Affichage du nombre de Points lors de la commande.
+
 -Notification pour afficher le nombre de points ajoutés au compte.
+
 -Ajout des points sur le compte de l'utilisateur.
 
 ### Durée : 
 
 -Implémentation : 10 heures
+
 -Testing : 2 heures
+
 
 Critères d'acceptation / de validation : 
 
 Backend : 
 
 -Les routes marchent correctement.
+
 -les méthodes demandant un rôle spécifique, respecte cette distinction.
+
 -Les tests ont été faits.
+
 -les points ne peuvent pas être ajoutés si le paiement est refusé.
 
 
 Frontend : 
 -La notification est affichée correctement.
+
 -Les points sont calculés en respectant la règle et sont affichés à la fin de la commande et de nouveau avec la notification.
+
 -Les points sont affichés sur la page de la boutique.
 
 ### Maquettes 
