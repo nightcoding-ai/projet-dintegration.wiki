@@ -69,6 +69,7 @@ Malheureusement MongoDB connait quelques défauts, inconvénients qui feraient f
 | CouchDB |  |  |  |
 | Redis |  |  |  |
 | HBase |  |  |  |
+
 <a href="https://waytolearnx.com/2019/10/comparatif-des-bases-de-donnees-nosql.html">Source</a>
 
 ***
