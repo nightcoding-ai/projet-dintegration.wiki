@@ -186,8 +186,10 @@ Frontend :
 ### Maquettes 
 
 ![Maquette boutique affichage des points](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/bangoo_boutique_points.png)
+
 ![Maquette calcul des points](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/bangoo_panier_points.png)
-![Maquette notifications](hthttps://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/bangoo_panier_notification.png)
+
+![Maquette notifications](https://github.com/nightcoding-ai/projet-dintegration/blob/develop/Maquette%20Wiki/bangoo_panier_notification.png)
 
 
 
