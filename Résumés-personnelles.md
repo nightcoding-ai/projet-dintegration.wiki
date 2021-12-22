@@ -1,1 +1,3 @@
-En construction
+# Nicolas Martou
+
+Ce projet est le dernier projet en groupe que nous faisons dans le cadre de cours et qui est annoncé depuis la première année. Il était conséquent dans la demande mais aussi dans la réalisation. Nous n'avons eut aucun problème avec toutes les personnes qui ont travaillé sur le projet et l'entente était bonne. J'ai apprécié travailler sur ce projet car il nous demandais de mettre en place l'entièreté des points nécessaire à la réalisation d'un projet pouvant servir de produit pour une entreprise. Entendre que notre client est très content du résultat et qu'il est prêt à continuer un partenariat avec notre produit me renforce dans l'idée que nous avons été efficace et intéressant.
