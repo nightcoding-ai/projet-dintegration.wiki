@@ -75,6 +75,23 @@
 
 # Base de données
 
+- [Comparatif de DB NoSQL](https://waytolearnx.com/2019/10/comparatif-des-bases-de-donnees-nosql.html)
+> consulté le 22/12/2021
+
+- [Comparatif Cassandra DB](https://analyticsinsights.io/apache-cassandra-avantages-et-inconvenients/)
+> consulté le 22/12/2021
+
+- [Comparatif Couch DB](https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/presentation-de-couchdb/)
+> consulté le 22/12/2021
+
+- [Comparatif Redis](https://blog.link-value.fr/redis-ae0cac58ff25)
+> consulté le 22/12/2021
+
+- [Comparatif de DB NoSQL](https://www.journaldunet.com/solutions/dsi/1194284-base-nosql-laquelle-choisir-pour-quels-besoins/)
+> consulté le 22/12/2021
+
+- [Comparatif de HBase](https://forum.huawei.com/enterprise/fr/quelles-sont-les-caract%C3%A9ristiques-et-les-contrastes-entre-hive-et-hbase/thread/599956-100381)
+> consulté le 22/12/2021
 
 # Testing
 - [Testing JS de Mocha](https://github.com/mochajs/mocha-examples)
