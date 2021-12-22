@@ -38,7 +38,11 @@ La base de données est le stockage des données relatives à notre plateforme e
 
 # Sécurité HTTP
 
-Pour sécuriser l'utilisation de la surface web nous utiliserons en production un certificat HTTPS afin de limiter les risques et limiter les attaques de l'homme du milieu (fait de se placer entre le client et le serveur afin de récupérer les données du client). Afin de s'assurer l'utilisation d'HTTPS, nous forçons les requêtes à se faire en HTTPS via notre Backend et ce malgré une requête HTTP.
+Pour sécuriser l'utilisation de la surface web nous utiliserons en production un certificat HTTPS afin de limiter les risques et limiter les attaques de l'homme du milieu (fait de se placer entre le client et le serveur afin de récupérer les données du client). Etant donné que nous utilisons l'hébergeur Heroku, le certificat de sécurité est valide et est délivré par Amazon. Le certificat utilise la technique de chiffrement "sha256RSA".
+
+Afin de s'assurer l'utilisation d'HTTPS, nous forçons les requêtes à se faire en HTTPS via notre Backend et ce malgré une requête HTTP. Ce phénomène a pour but d'éviter toute tentatives des hackers d'outre passer les sécurités mises en place via simplement une réécriture de l'url.
+
+![Certificat HTTPS](https://cdn.discordapp.com/attachments/888019915175497809/923314105899692122/unknown.png)
 
 # Sécurité backend
 
@@ -54,12 +58,26 @@ Le chiffrement de nos communications via SSL se fait grâce à Heroku qui prend 
 
 # GDPR
 
-Afin de mettre en place la lecture et l'adhésion de nos clients et partenaires, nous gérons cette étape lors de l'inscription. Si quelqu'un refuse d'accepter ce que dis nos règles, il ne pourra simplement pas s'inscrire et donc utiliser nos fonctionnalités avancées. Toutes informations supplémentaires concernant le GDPR se trouve au lien <a href="https://github.com/nightcoding-ai/projet-dintegration/wiki/GDPR">suivant</a>.
+Afin de mettre en place la lecture et l'adhésion de nos clients et partenaires, nous gérons cette étape lors de l'inscription. Un onglet est constamment disponible dans notre "footer" dans "Mentions légales" reprenant nos règles d'utilisation. Si quelqu'un refuse d'accepter ce que dis nos règles, il ne pourra simplement pas s'inscrire et donc utiliser nos fonctionnalités avancées. Toutes informations supplémentaires concernant le GDPR se trouve au lien <a href="https://github.com/nightcoding-ai/projet-dintegration/wiki/GDPR">suivant</a>.
 
 # Redondance
 
-# Politiques
+MongoDB utilise du RAID 10 (ou 1+0) qui permet une répartition d'un disque sur 4. Deux disques sont utilisés pour le stockage initial et les deux autres sont des copies des deux premiers. En bref, ce système peut perdre au maximum 1 disque sinon les données sont inutilisable si un deuxième est perdu.
+
+<a href="https://www.mongodb.com/blog/post/performance-best-practices-hardware-and-os-configuration">Source MongoDB</a>, <a href="https://fr.wikipedia.org/wiki/RAID_(informatique)">RAID 10</a>
+
+# DRP, RTO, RPO
+
+Nous utilisons une base de données MongoDB hébergée chez AWS (Amazon Web Services). Le DRP (Disaster Recovery Plan), RTO (Recovery Time Objective) et RPO (Recovery Point Objective) sont définis en fonction de nos paramètres de nos clusters. Ici, nous avons activé le backup automatique permettant une récupération de la DB toutes les 6 heures. 
+
+<a href="https://www.mongodb.com/backup-and-its-role-disaster-recovery">Source MongoDB</a>
 
 # Isolation des services et réseaux
 
-Les services
+## Firewall 
+
+Heroku possède un firewall automatique qui ne donne accès qu'aux ports dont on a besoin pour nos produits. Pour notre produit, nous avons un projet NodeJS donc il possède deux ports : l'un pour le "frontend" et un autre pour le "backend". 
+
+## Le réseau
+
+Les réseaux (et leur système) utilisés par Heroku et MongoDB sont propres à leur architecture. Ils ne sont donc pas disponibles au grand publique mais ce sont des entreprises sérieuses en qui nous avons confiance. 
