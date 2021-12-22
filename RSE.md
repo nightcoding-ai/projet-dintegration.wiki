@@ -41,3 +41,4 @@ Le gaspillage n'est pas un fait venant uniquement des grandes surfaces. Il provi
 
 ## Green-IT
 
+Le Green-IT est une façon de penser pour recycler, réutiliser, penser écologie pour l'informatique car celui-ci représente la plus grande production de CO2 dans le monde. Nous avons un sites affichant l'essentiel pour nos clients en termes d'images. La limitation des ressources utilisée permet donc d'avoir un produit viable mais ne consommant pas trop d'énergie et donc ne produit pas trop de CO2.
