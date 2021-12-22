@@ -70,9 +70,10 @@ Malheureusement MongoDB connait quelques défauts, inconvénients qui feraient f
 | Redis | Il fonctionne en mémoire, ce qui le rend rapide et performant. Orienté clé-valeur. | Rapide, accessible et performant. Des types de données avancées. Sécurité de la persistance des données (si redémarrage de la machine, pas de perte de données). File d'attente d'actions. Gestion d'écritures concurrentes. | Sécurisation relative des échanges. Problème de gestion des erreurs |
 | HBase | Orienté colonne. | Utile pour des tâches informatiques complexes semblable au Big Data. Les opérations s'exécutent en temps réel. Prend en charge les partitions des tables. Division en famille de colonne. Versionnage des données. | Nécessite un gros travail de structuration. Doit apprendre le langage personnalisé de HBase. Ne peut pas être utilisé avec des modèles d'accès complexes (exemple: jointures). |
 
-<a href="https://waytolearnx.com/2019/10/comparatif-des-bases-de-donnees-nosql.html">Comparatif de DB NoSQL</a>
-<a href="https://blog.link-value.fr/redis-ae0cac58ff25">Avantages et inconvénients Redis</a>
-<a href="https://forum.huawei.com/enterprise/fr/quelles-sont-les-caract%C3%A9ristiques-et-les-contrastes-entre-hive-et-hbase/thread/599956-100381">Avantages et inconvénients HBase</a>
+Sources : 
+- <a href="https://waytolearnx.com/2019/10/comparatif-des-bases-de-donnees-nosql.html">Comparatif de DB NoSQL</a>
+- <a href="https://blog.link-value.fr/redis-ae0cac58ff25">Avantages et inconvénients Redis</a>
+- <a href="https://forum.huawei.com/enterprise/fr/quelles-sont-les-caract%C3%A9ristiques-et-les-contrastes-entre-hive-et-hbase/thread/599956-100381">Avantages et inconvénients HBase</a>
 
 ***
 ![Logo Express](https://expressjs.com/images/express-facebook-share.png)
