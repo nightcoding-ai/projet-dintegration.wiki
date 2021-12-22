@@ -23,3 +23,37 @@ Finalement, il vous faudra indiquer l'adresse de votre base de données _MongoDB
 Dans cette étape, il vous suffira de vous déplacer dans les dossier ```/projet-dintegration/frontend/``` et ```/projet-dintegration/backend/``` et de lancer la commande ```npm start``` dans chacun des dossiers. Cela va, d'une part lancer la partie "frontend" (partie client), et d'autre part lancer la partie "backend" (partie serveur).
 
 Et voilà !
+
+# Installation du projet sur un hébergeur Heroku
+
+## Etape 1 : Prérequis
+
+Pour que l'installation puisse se faire, il nous faut quelques prérequis : 
+- Tout d'abord il faut que le projet soit posté sur GitHub.
+- Deuxièmement, le backend doit se situer dans le dossier courant ("/mondossier/") du projet tandis que le frontend doit être enfant de ce dossier ("/mondossier/frontend").
+- Ajouté à cela, votre fichier "package.json" (dans le dossier courant) doit contenir les lignes suivantes : 
+```
+"scripts": { 
+"heroku-prebuild": "npm install",
+"heroku-postbuild": "cd frontend && npm install && npm run build" }
+```
+et votre server.js doit contenir les lignes : 
+```
+const path = require('path')
+app.use(express.static(path.resolve(__dirname, "./frontend/build")));
+```
+- Ensuite, il faut se connecter à l'application Heroku avec un compte que vous aurez créé.
+- Il faut créer une application dans votre "Dashboard" Heroku.
+- Finalement, vous devez connecter votre compte GitHub avec votre application Heroku au chemin "_Dashboard>monApplication>Deploy>Deployement method_".
+
+## Etape 2 : Installation
+
+Pour installer ce projet, il faut référencer le nom de votre projet dans la recherche dans vos "repository" GitHub afin de lier les deux projets. Par la suite vous pouvez décider d'appliquer un déploiement automatique d'une branche en particulier. Et finalement, vous pouvez lancer le déploiement via le bouton "Deploy Branch".
+
+## Etape 3 : Logs
+
+Le débogage est indispensable pour l'installation d'un projet donc pour accéder à ceux-ci, voici les chemins à savoir : 
+- Dans l'onglet "Overview" de votre projet Heroku, vous pouvez voir vos "Latest activity" (dernière activité en français) vous permettant de voir les derniers déploiements qui ont été réalisé sur votre projet. Grâce à cela, vous pouvez accéder aux logs du déploiement que vous souhaitez.
+- Sur le bouton "More", vous pouvez appuyer sur l'onglet "View logs" qui vous permettra d'accéder au logs généraux de la machine de votre projet.
+
+Maintenant vous savez tous sur l'installation d'un projet avec l'hébergeur Heroku.
