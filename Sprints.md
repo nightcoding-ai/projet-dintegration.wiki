@@ -302,14 +302,55 @@ Voici ce qui cloture le sprint retrospective du sprint 4 de notre projet d'inté
 Le début du sprint n°5 nous a permis à nouveau de fixer nos buts pour cette période. Nous avons décidé de nous concentrer sur la fin des US en lien avec les contacts, la fin du panier, la fin des utilisateurs, la réalisation de test et le début du payement en ligne.
 
 # Daily Scrum meetings : 
-> Responsable : 
+> Responsable : Brogniet Geoffrey
+<summary> <u>Comment avez-vous communiqué entre vous durant le sprint ? Quand ? Qui ? Pour le daily Scrum et en dehors ?</u> </summary>
+
+Nous avons continué à utiliser Discord comme outil de communication, pour nous 5.
+
+
+<summary> <u>Avez-vous eu l'occasion d'organiser parfois des Daily Scrum Meetings ? Alternatives ?</u> </summary>
+
+Il fut très compliqué de se retrouver à 5 lors de ce sprint, car nous avons eu des projets à côté qui demandaient toute notre attention.
+Mais nous avons tout de même réussis à beaucoup plus se voir et s'appeler sur Discord que le Sprint précédent. 
 
 ## Sprint Review :
-> Responsable : 
+> Responsable : Simon Kinet
+
+Le groue est satisfait mais inquiet de l'avancement du projet. Beaucoup reste à faire et le bout du tunnel est proche, il y a également cette inquiétude auprès de nos professeurs qui nous ont fait la même remarque. Mais nous sommes toujours content d'aboutir à des résultats. 
 
 ## Sprint Retrospective : 
-> Responsable : 
+> Responsable : Christopher Fauconnier
 
+
+<summary>  <u>Déroulement du sprint</u>  </summary>
+
+Nous pensons en majorité que le Sprint N°5 s'est bien déroulé mais fut très compliqué car encore une fois nous avions d'autres présentations durant la semaine qui demandaient du travail de préparation. 
+
+![Form equipe sprint 5]()
+
+Dans les points à changer pour les futurs sprint se trouvent : 
+
+- Meilleur gestion du temps
+
+
+
+
+
+<summary>  <u>Le groupe et les résultats </u>  </summary>
+
+Nous pensons, tout le groupe, que les résultats obtenus étaient bons. Nous avons été satisfait de ce que nous avons réalisé. 
+
+En ce qui concerne l'équipe et la relation dans l'équipe, voici un schéma avec légende de ce que nous en pensons : 
+![Graphique sprint n°5 equipe]()
+
+
+A propos des méthodes de travail, nous n'avons pas grand chose à dire. Tout fonctionne comme il faut. 
+
+Et enfin, au sujet de la productivité, voici les points qui pourraient aider à l'amélioration de celle-ci : 
+
+- Se donner des objectifs en temps et en taille
+
+Voici ce qui cloture le sprint retrospective du sprint 4 de notre projet d'intégration.
 ## Horaire
 
 Les Daily Sprint meetings sont organisés au nombre de 2 fois par semaine. Les dates sont variables selon les disponibilités de chacun, par défaut ceux-ci sont organisés le lundi après midi (permet de parler de chacun fait depuis le jeudi dernier) et le jeudi matin (permet de parler de chacun  fait depuis lundi). 
