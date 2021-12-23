@@ -35,6 +35,9 @@ Une réunion se fait soit chaque mercredi ou chaque samedi durant une quinzaine 
 - Reste à faire le barcode et le paiement, ce qui est très important pour le paiement. 
 - Mettre un onglet boutique dans la barre de navigation. 
 
+## Réunion du 15 décembre 2021
+- Paypal est trop peu courant chez notre client et préfère utiliser les cartes bancaires donc demande d'intégrer ça.
+
 ## Réunion finale - Présentation du produit 
 - Le client est très satisfait du produit, du site. 
 - Petites remarques de style qui ont été corrigées.
