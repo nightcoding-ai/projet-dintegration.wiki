@@ -5,6 +5,10 @@ Nous avons décidé de travailler sur git un utilisant un workflow en branches.
 
 Pour chaque sprint ou features nous créons une nouvelle branche qui est liée à notre branche principal qui est develop. A chaque fin de features ou de sprint nous mergons vers la branche develop pour qu'on puisse tout mettre en commun. Nous avons décidé de laisser la branche main non utilisée pour l'instant car nous voulons que cette branche soit utilisée qu'à la fin du projet ou quand on a fini chaque version du site. 
 
+A chaque fois qu'une feature, qu'une US était finie ou qu'une tâche était fini, on réalisait un merge sur notre branche principal qui était la branche develop. Nous avons pour chaque merge alors regardé si il n'y avait pas de conflits et si tout était bon avant de push le merge dans le branche. Donc une personne autre que le réalisation du merge devait vérifier cela. 
+
+
+
 En résumé : 
 - develop : sert a tout mettre en commun
 - features/sprint : sert à chaque nouvelles fonctionnalités qui seront mises dans develop
