@@ -44,16 +44,36 @@
 
 > site : medium.com
 
+- [Paypal Developper](https://developer.paypal.com/home)
+> Paiement en ligne
+
+> Site : developer.paypal.com, visité plusieurs fois durant le sprint 4
+
+-[Stripe](https://stripe.com/en-be?utm_campaign=paid_brand-BE_fr_Search_Brand_Stripe-1045154821&utm_medium=cpc&utm_source=google&ad_content=267370252518&utm_term=aud-425122531190:kwd-295607662702&utm_matchtype=e&utm_adposition=&utm_device=c&gclid=CjwKCAiAtouOBhA6EiwA2nLKH-LjKgUyC6NUnCj6roj5VAP7t5DXvzMyN3U7m9Vm-s98aWbxtUyZRBoCMQQQAvD_BwE)
+> Plateforme de paiement en ligne, visitée plusieurs fois durant le sprint 5 et final
+
+> Site : stripe.com
+
 # Backend
 - [Salement de mot de passe](https://openbase.com/js/argon2)
 > Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
 
 > Site : openbase.com
 
+- [Paypal Developper](https://developer.paypal.com/home)
+> Paiement en ligne
+
+> Site : developer.paypal.com, visité plusieurs fois durant le sprint 4
+
 - [Envoie de mail avec React]()
 > Documentation et informations générales sur un algorithme de salement de mot de passe, consulté le 20/10/2021
 
 > Site : openbase.com
+
+-[Stripe](https://stripe.com/en-be?utm_campaign=paid_brand-BE_fr_Search_Brand_Stripe-1045154821&utm_medium=cpc&utm_source=google&ad_content=267370252518&utm_term=aud-425122531190:kwd-295607662702&utm_matchtype=e&utm_adposition=&utm_device=c&gclid=CjwKCAiAtouOBhA6EiwA2nLKH-LjKgUyC6NUnCj6roj5VAP7t5DXvzMyN3U7m9Vm-s98aWbxtUyZRBoCMQQQAvD_BwE)
+> Plateforme de paiement en ligne, visitée plusieurs fois durant le sprint 5 et final
+
+> Site : stripe.com
 
 # Fullstack
 - [Formation MERN](https://openclassrooms.com/fr/courses/6390246-passez-au-full-stack-avec-node-js-express-et-mongodb)
@@ -72,6 +92,8 @@
 > consulté le 05/11/2021
 
 > Site : varonis.com
+
+
 
 # Base de données
 
