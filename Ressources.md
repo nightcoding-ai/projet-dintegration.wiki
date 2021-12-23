@@ -49,7 +49,7 @@
 
 > Site : developer.paypal.com, visité plusieurs fois durant le sprint 4
 
--[Stripe](https://stripe.com/en-be?utm_campaign=paid_brand-BE_fr_Search_Brand_Stripe-1045154821&utm_medium=cpc&utm_source=google&ad_content=267370252518&utm_term=aud-425122531190:kwd-295607662702&utm_matchtype=e&utm_adposition=&utm_device=c&gclid=CjwKCAiAtouOBhA6EiwA2nLKH-LjKgUyC6NUnCj6roj5VAP7t5DXvzMyN3U7m9Vm-s98aWbxtUyZRBoCMQQQAvD_BwE)
+- [Stripe](https://stripe.com/en-be?utm_campaign=paid_brand-BE_fr_Search_Brand_Stripe-1045154821&utm_medium=cpc&utm_source=google&ad_content=267370252518&utm_term=aud-425122531190:kwd-295607662702&utm_matchtype=e&utm_adposition=&utm_device=c&gclid=CjwKCAiAtouOBhA6EiwA2nLKH-LjKgUyC6NUnCj6roj5VAP7t5DXvzMyN3U7m9Vm-s98aWbxtUyZRBoCMQQQAvD_BwE)
 > Plateforme de paiement en ligne, visitée plusieurs fois durant le sprint 5 et final
 
 > Site : stripe.com
@@ -70,7 +70,7 @@
 
 > Site : openbase.com
 
--[Stripe](https://stripe.com/en-be?utm_campaign=paid_brand-BE_fr_Search_Brand_Stripe-1045154821&utm_medium=cpc&utm_source=google&ad_content=267370252518&utm_term=aud-425122531190:kwd-295607662702&utm_matchtype=e&utm_adposition=&utm_device=c&gclid=CjwKCAiAtouOBhA6EiwA2nLKH-LjKgUyC6NUnCj6roj5VAP7t5DXvzMyN3U7m9Vm-s98aWbxtUyZRBoCMQQQAvD_BwE)
+- [Stripe](https://stripe.com/en-be?utm_campaign=paid_brand-BE_fr_Search_Brand_Stripe-1045154821&utm_medium=cpc&utm_source=google&ad_content=267370252518&utm_term=aud-425122531190:kwd-295607662702&utm_matchtype=e&utm_adposition=&utm_device=c&gclid=CjwKCAiAtouOBhA6EiwA2nLKH-LjKgUyC6NUnCj6roj5VAP7t5DXvzMyN3U7m9Vm-s98aWbxtUyZRBoCMQQQAvD_BwE)
 > Plateforme de paiement en ligne, visitée plusieurs fois durant le sprint 5 et final
 
 > Site : stripe.com
