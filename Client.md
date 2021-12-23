@@ -35,4 +35,7 @@ Une réunion se fait soit chaque mercredi ou chaque samedi durant une quinzaine 
 - Reste à faire le barcode et le paiement, ce qui est très important pour le paiement. 
 - Mettre un onglet boutique dans la barre de navigation. 
 
-
+## Réunion finale - Présentation du produit 
+- Le client est très satisfait du produit, du site. 
+- Petites remarques de style qui ont été corrigées.
+- Grande possibilité de l'utiliser lorsque que ça sera à 100% fini. 
