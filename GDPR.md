@@ -19,7 +19,7 @@ Nos mesures à propos de la vie privée de nos utilisateurs sont les suivantes :
 
 
 - Les données sur la personne au niveau bancaire sont les suivantes : 
-    - Aucune, nous utilisons Paypal qui eux vont garder chez eux les données bancaires donc il faut se référer au [GDPR de Paypal](https://www.paypal.com/fr/webapps/mpp/gdpr-readiness-requirements)
+    - Aucune, nous utilisons Stripe qui eux vont garder chez eux les données bancaires donc il faut se référer au [GDPR de Stripe](https://stripe.com/fr-be/guides/general-data-protection-regulation)
 
 - Les données à propos des achats de nos clients : 
     - Les points de nos clients liés à leurs comptes. A chaque commande ils gagnent des points et ces points sont liés à leurs commandes.
