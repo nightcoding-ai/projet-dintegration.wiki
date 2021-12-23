@@ -1,3 +1,7 @@
 # Nicolas Martou
 
 Ce projet est le dernier projet en groupe que nous faisons dans le cadre de cours et qui est annoncé depuis la première année. Il était conséquent dans la demande mais aussi dans la réalisation. Nous n'avons eut aucun problème avec toutes les personnes qui ont travaillé sur le projet et l'entente était bonne. J'ai apprécié travailler sur ce projet car il nous demandais de mettre en place l'entièreté des points nécessaire à la réalisation d'un projet pouvant servir de produit pour une entreprise. Entendre que notre client est très content du résultat et qu'il est prêt à continuer un partenariat avec notre produit me renforce dans l'idée que nous avons été efficace et intéressant.
+
+# Geoffrey Brogniet
+
+Ce projet fut le projet le plus intéressant sur les trois années du cursus. Il nous a permis de réaliser toutes les matières que nous avons apprises et surtout nous a permis d'apprendre de nouvelles technologies ou intégration. Ce qui fut bien aussi fut l'entente dans le groupe, bonne équipe de travail et bonne communication. L'idée de me dire que notre projet pourra réellement être utilisé me force à terminer ce projet complétement aussi, ce qui est très bien pour continuer l'intégration du site et surtout garder un œil sur un projet d'école qui pourra devenir plus que ça. 
