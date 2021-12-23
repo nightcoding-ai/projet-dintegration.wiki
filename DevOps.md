@@ -17,4 +17,4 @@ En résumé :
 ## À propos du DevOps : 
 
 À propos de ça, nous développons en permanence mais surtout avant de développer nous communiquons au sein de groupe sur qui fait quoi. Un fois que quelqu'un a fini quelque chose, une fonctionnalité ou que le sprint est fini nous vérifions les codes de tout le monde afin déjà de connaitre le code et voir si il y a sujet à amélioration.  
-Une suite de tests en backend est disponible dans GitHub Actions, les tests frontend sont à venir.
+Une suite de tests en backend est disponible dans GitHub Actions
